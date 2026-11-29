@@ -144,6 +144,7 @@
 - [AIChat](https://github.com/sigoden/aichat)
 - [Hermes Studio](https://hermes-studio.ai/) / [github](https://github.com/EKKOLearnAI/hermes-studio)
 - [Enchanted](https://github.com/gluonfield/enchanted) / [apple]
+- [Off Grid AI Mobile](https://getoffgridai.co/) - Offline AI chat, vision and speech-to-text on the phone / [android] / [apple] / [github](https://github.com/off-grid-ai/OGAM)
 
 ## Office suites
 
