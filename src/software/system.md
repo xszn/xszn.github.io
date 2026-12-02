@@ -106,6 +106,7 @@ Unfinished.
 - [LayoutKeeper](https://github.com/tumingke0/LayoutKeeper) - External display window layout restorer & brightness sync
 - [Cockpit](https://yorben.me/cockpit) - Native macOS menu bar productivity HUD / [github](https://github.com/Yvsleyen00941/Cockpit)
 - [Tape](https://yorben.me/tape) - Stock ticker for macOS beside the Dock / [apple] / [github](https://github.com/Yvsleyen00941/Tape)
+- [Veil](https://yorben.me/veil/) - Freezes the whole screen except the one or two apps you are working in / [apple] / [github](https://github.com/Yvsleyen00941/Veil)
 
 ### Windows utility
 
