@@ -287,7 +287,7 @@
 - [Text Grab](https://textgrab.net/) / [windows] / [github](https://github.com/TheJoeFin/Text-Grab)
 - [NormCap](https://dynobo.github.io/normcap/) / [github](https://github.com/dynobo/normcap)
 
-## Shopping software
+## E-commerce software
 
 - [ShrinkWatch EU](https://emirmrkaljevic.github.io/shrinkwatch-eu/) - Price per kg or litre and shrinkflation warnings on EU grocery shops / [browser] / [github](https://github.com/emirmrkaljevic/shrinkwatch-eu)
-- [truediscount](https://emirmrkaljevic.github.io/truediscount/) - Shows whether a sale on an EU shop is real by comparing it with the 30-day lowest price, with a price graph / [browser] / [github](https://github.com/emirmrkaljevic/truediscount)
+- [truediscount](https://emirmrkaljevic.github.io/truediscount/) - Shows whether a sale on an EU shop is real by comparing it with the 30-day lowest price / [browser] / [github](https://github.com/emirmrkaljevic/truediscount)
