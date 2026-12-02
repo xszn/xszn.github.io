@@ -86,7 +86,7 @@
   - [Clash Meta for Android](https://github.com/MetaCubeX/ClashMetaForAndroid) / [android]
   - [Sing-box](https://sing-box.sagernet.org/) / [github](https://github.com/SagerNet/sing-box)
   - [Hiddify](https://hiddify.com/) / [github](https://github.com/hiddify/hiddify-app)
-  - [NekoBox for Android](https://matsuridayo.github.io/) / [android] / [github](https://github.com/MatsuriDayo/NekoBoxForAndroid)
+  - [Zephyron](https://github.com/NineUPFLOW/Zephyron) / [windows]
 - [Shadowsocks](https://shadowsocks.org/) / [Indexes](https://shadowsocks.org/doc/getting-started.html#gui-clients) / [github](https://github.com/shadowsocks)
   - [Shadowsocks for Android](https://github.com/shadowsocks/shadowsocks-android) / [android]
 
