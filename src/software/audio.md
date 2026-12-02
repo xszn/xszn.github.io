@@ -43,9 +43,9 @@
 
 ### Online music players
 
-- [LX Music](https://lxmusic.toside.cn/) - 音乐查找工具 / [github](https://github.com/lyswhut/)
-- [Spotube](https://spotube.cc/) - 音乐流媒体平台 / [github](https://github.com/KRTirtho/spotube)
-- [MusicFree](https://musicfree.catcat.work/) - 一个插件化的音乐播放器 / [github](https://github.com/maotoumao/MusicFree)
+- [LX Music](https://lxmusic.toside.cn/) / [github](https://github.com/lyswhut/)
+- [Spotube](https://spotube.cc/) / [github](https://github.com/KRTirtho/spotube)
+- [MusicFree](https://musicfree.catcat.work/) / [github](https://github.com/maotoumao/MusicFree)
 - [Nuclear](https://nuclearplayer.com/) / [github](https://github.com/nukeop/nuclear)
 - [Alger Music Player](http://music.alger.fun/) / [github](https://github.com/algerkong/AlgerMusicPlayer)
 - [Listen 1](https://listen1.github.io/listen1/) / [github](https://github.com/listen1)
