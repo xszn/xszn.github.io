@@ -2,7 +2,6 @@
 
 ## 电子书阅读器 {#e-readers}
 
-- [Rime](https://yorben.me/rime) / [apple] / [github](https://github.com/Yvsleyen00941/Rime)
 - [Koodo Reader](https://koodoreader.com/) / [github](https://github.com/koodo-reader/koodo-reader)
 - [KOReader](https://koreader.rocks/) / [github](https://github.com/koreader/koreader)
 - [Calibre](https://calibre-ebook.com/) / [github](https://github.com/kovidgoyal/calibre)
@@ -15,6 +14,7 @@
 - [ReadAny](https://codedogqby.github.io/ReadAny/) / [github](https://github.com/codedogQBY/ReadAny)
 - [Myne](https://pool-of-tears.github.io/#myne) / [android] / [github](https://github.com/Pool-Of-Tears/Myne)
 - [Book's Story](https://github.com/Acclorite/book-story) / [android]
+- [Rime](https://yorben.me/rime) / [apple] / [github](https://github.com/Yvsleyen00941/Rime)
 
 ## 十六进制编辑器 {#hex-editors}
 

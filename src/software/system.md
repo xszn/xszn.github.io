@@ -99,12 +99,13 @@ Unfinished.
 ### Mac utility
 
 - [MonitorControl](https://monitorcontrol.app/) / [github](https://github.com/MonitorControl/MonitorControl)
-- [Cockpit](https://yorben.me/cockpit) - Native macOS menu bar productivity HUD / [github](https://github.com/Yvsleyen00941/Cockpit)
-- [Tape](https://yorben.me/tape) - Stock ticker for macOS beside the Dock / [github](https://github.com/Yvsleyen00941/Tape)
 - [Ice](https://icemenubar.app/) - Menu bar manager / [github](https://github.com/jordanbaird/Ice)
 - [AltTab](https://alt-tab.app/) - Task switcher / [github](https://github.com/lwouis/alt-tab-macos)
 - [Mac Mouse Fix](https://macmousefix.com/) / [github](https://github.com/noah-nuebling/mac-mouse-fix)
+- [Chief](https://github.com/hupao-creator/Chief) - Chief brings your AI agents together and gets them cooking
 - [LayoutKeeper](https://github.com/tumingke0/LayoutKeeper) - External display window layout restorer & brightness sync
+- [Cockpit](https://yorben.me/cockpit) - Native macOS menu bar productivity HUD / [github](https://github.com/Yvsleyen00941/Cockpit)
+- [Tape](https://yorben.me/tape) - Stock ticker for macOS beside the Dock / [apple] / [github](https://github.com/Yvsleyen00941/Tape)
 
 ### Windows utility
 

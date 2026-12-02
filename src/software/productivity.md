@@ -144,7 +144,7 @@
 - [AIChat](https://github.com/sigoden/aichat)
 - [Hermes Studio](https://hermes-studio.ai/) / [github](https://github.com/EKKOLearnAI/hermes-studio)
 - [Enchanted](https://github.com/gluonfield/enchanted) / [apple]
-- [Off Grid AI Mobile](https://getoffgridai.co/) - Offline AI chat, vision and speech-to-text on the phone / [android] / [apple] / [github](https://github.com/off-grid-ai/OGAM)
+- [Off Grid AI Mobile](https://getoffgridai.co/mobile/) - Offline AI chat, vision and speech-to-text on the phone / [github](https://github.com/off-grid-ai/OGAM)
 
 ## Office suites
 
@@ -183,14 +183,6 @@
 - [TypeWhisper](https://github.com/TypeWhisper/typewhisper-mac) / [apple]
 - [Voquill](https://voquill.com/dictation) / [github](https://github.com/voquill/voquill)
 - [LazyTyper](https://lazytyper.com/) / [github](https://github.com/oldcai/LazyTyper-releases)
-<!-- - [Voice Recognition to Text Tool](https://github.com/jianchang512/stt) / [windows]
-- [pyVideoTrans](https://pyvideotrans.com/) / [windows] / [github](https://github.com/jianchang512/pyvideotrans)
-- [audapolis](https://github.com/bugbakery/audapolis)
-- [AutoSubs](https://tom-moroney.com/auto-subs/) / [github](https://github.com/tmoroney/auto-subs)
-- [LiveCaptions Translator](https://github.com/SakiRinn/LiveCaptions-Translator) / [windows]
-- [Voice-Pro](https://github.com/abus-aikorea/voice-pro) / [web]
-- [OmniVoice Studio](https://palash.dev/omnivoice/) / [github](https://github.com/debpalash/OmniVoice-Studio)
-- [WhisperJAV](https://github.com/meizhong986/WhisperJAV) - A subtitle generator for Japanese Adult Videos -->
 
 ## PDF software
 

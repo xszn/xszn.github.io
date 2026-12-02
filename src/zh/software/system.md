@@ -99,12 +99,13 @@
 ### Mac 实用工具 {#mac-utility}
 
 - [MonitorControl](https://monitorcontrol.app/) - 显示器控制软件 / [github](https://github.com/MonitorControl/MonitorControl)
-- [Cockpit](https://yorben.me/cockpit) - 原生 macOS 菜单栏效率工具台 / [github](https://github.com/Yvsleyen00941/Cockpit)
-- [Tape](https://yorben.me/tape) - 原生 macOS 股票行情小组件 / [github](https://github.com/Yvsleyen00941/Tape)
 - [Ice](https://icemenubar.app/) - 菜单栏管理工具 / [github](https://github.com/jordanbaird/Ice)
 - [AltTab](https://alt-tab.app/) - 任务切换器 / [github](https://github.com/lwouis/alt-tab-macos)
 - [Mac Mouse Fix](https://macmousefix.com/) / [github](https://github.com/noah-nuebling/mac-mouse-fix)
+- [Chief](https://github.com/hupao-creator/Chief) - 把你的 AI Agent 聚到一起
 - [LayoutKeeper](https://github.com/tumingke0/LayoutKeeper) - 外接显示器窗口布局恢复与亮度跟随工具
+- [Cockpit](https://yorben.me/cockpit) - 原生 macOS 菜单栏效率工具台 / [github](https://github.com/Yvsleyen00941/Cockpit)
+- [Tape](https://yorben.me/tape) - 原生 macOS 股票行情小组件 / [apple] / [github](https://github.com/Yvsleyen00941/Tape)
 
 ### Windows 实用工具 {#windows-utility}
 
