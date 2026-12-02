@@ -106,6 +106,7 @@
 - [LayoutKeeper](https://github.com/tumingke0/LayoutKeeper) - 外接显示器窗口布局恢复与亮度跟随工具
 - [Cockpit](https://yorben.me/cockpit) - 原生 macOS 菜单栏效率工具台 / [github](https://github.com/Yvsleyen00941/Cockpit)
 - [Tape](https://yorben.me/tape) - 原生 macOS 股票行情小组件 / [apple] / [github](https://github.com/Yvsleyen00941/Tape)
+- [Veil](https://yorben.me/veil/) - 专注工具，为整个屏幕覆上冰霜，只留下正在使用的一两个应用 / [apple] / [github](https://github.com/Yvsleyen00941/Veil)
 
 ### Windows 实用工具 {#windows-utility}
 
