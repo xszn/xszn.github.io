@@ -7,7 +7,7 @@
 - [Frame](https://www.framegui.app/) / [github](https://github.com/66HEX/frame)
 - [Freemake Video Converter](https://www.freemake.com/free_video_converter/) <Badge type="info" text="Freeware" />
 
-## 视频播放器
+## 视频播放器 {#media-players}
 
 - [mpv](https://mpv.io/) / [cli] / [github](https://github.com/mpv-player/mpv)
   - [mpv.net](https://github.com/mpvnet-player/mpv.net) - Windows with a modern GUI / [windows]
@@ -21,7 +21,7 @@
 - [Potplayer](https://potplayer.tv/) <Badge type="info" text="Freeware" />
 - [KMPlayer](https://www.kmplayer.com/) <Badge type="info" text="Freeware" />
 
-## 录屏软件
+## 录屏软件 {#screencasting-software}
 
 - [OBS Studio](https://obsproject.com/) / [github](https://github.com/obsproject/obs-studio)
 - [OpenScreen](https://openscreen.vercel.app/) / [github](https://openscreen.vercel.app/)
@@ -32,7 +32,7 @@
 - [Recordly](https://recordly.dev/) / [github](https://github.com/webadderallorg/Recordly)
 - [QuickRecorder](https://lihaoyun6.github.io/quickrecorder/) / [apple] / [github](https://github.com/lihaoyun6/QuickRecorder)
 
-## 视频编辑软件
+## 视频编辑软件 {#video-editing-software}
 
 - [CapCut](https://opencut.app/) / [web] / [github](https://github.com/opencut-app/opencut)
 - [LosslessCut](https://losslesscut.app/) / [github](https://github.com/mifi/lossless-cut)
@@ -42,11 +42,11 @@
 - [Beutl](https://beutl.beditor.net/) / [github](https://github.com/b-editor/beutl)
 - [Palmier Pro](https://www.palmier.io/) / [apple] / [github](https://github.com/palmier-io/palmier-pro)
 
-## 字幕编辑器
+## 字幕编辑器 {#subtitle-editors}
 
 - [字幕去除器](https://github.com/YaoFANGUK/video-subtitle-remover), [字幕提取器](https://github.com/YaoFANGUK/video-subtitle-extractor)
 
-## 视频超分辨率
+## 视频超分辨率 {#video-super-resolution}
 
 - Waifu2x-Extension-GUI / [windows] / [github](https://github.com/AaronFeng753/Waifu2x-Extension-GUI)
 - Real-ESRGAN / [github](https://github.com/xinntao/Real-ESRGAN), [Real-ESRGAN GUI](https://akarin.dev/realesrgan-gui/) / [github](https://github.com/TransparentLC/realesrgan-gui)
