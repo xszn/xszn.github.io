@@ -10,7 +10,7 @@
 
 ## App stores
 
-- [GitHub Store](https://github-store.org/) / [github](https://github.com/OpenHub-Store/Github-Store)
+- [Komi Store (GitHub Store)](https://komistore.app/) / [github](https://github.com/komi-store/komi-store)
 - [Mas](https://github.com/mas-cli/mas) - Mac Apple Store / [apple]
 - [F-Droid](https://f-droid.org/) / [android] / [github](https://github.com/f-droid/fdroidclient)
   - [Droid-ify](https://droidify.app/) / [android] / [github](https://github.com/Droid-ify/client)

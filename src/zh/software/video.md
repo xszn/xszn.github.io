@@ -1,18 +1,25 @@
-# 视频软件
+# 视频软件 {#video-software}
 
-## 视频转换器
+## 视频转换器 {#video-conversion-software}
 
 - [HandBrake](https://handbrake.fr/) / [github](https://github.com/HandBrake/HandBrake)
-- [Freemake Video Converter](https://www.freemake.com/free_video_converter/) - nonfree
+- [Shutter Encoder](https://www.shutterencoder.com/) / [github](https://github.com/paulpacifico/shutter-encoder)
+- [Frame](https://www.framegui.app/) / [github](https://github.com/66HEX/frame)
+- [Freemake Video Converter](https://www.freemake.com/free_video_converter/) <Badge type="info" text="Freeware" />
 
 ## 视频播放器
 
-- [mpv](https://mpv.io/) / [cli] / [github](https://github.com/mpv-player/mpv), mpv.net - GUI / [github](https://github.com/mpvnet-player/mpv.net), [IINA](https://iina.io/) / [apple] / [github](https://github.com/iina/iina)
-- [Jellyfin](https://jellyfin.org/) / [github](https://github.com/jellyfin/jellyfin)
-- [Kodi](https://kodi.tv/) / [github](https://kodi.tv/)
+- [mpv](https://mpv.io/) / [cli] / [github](https://github.com/mpv-player/mpv)
+  - [mpv.net](https://github.com/mpvnet-player/mpv.net) - Windows with a modern GUI / [windows]
+  - [IINA](https://iina.io/) / [apple] / [github](https://github.com/iina/iina)
 - [VLC media player](https://www.videolan.org/vlc/) / [github](https://github.com/videolan/vlc)
-- MPC-HC / [github](https://github.com/clsid2/mpc-hc), MPC-BE / [github](https://github.com/Aleksoid1978/MPC-BE)
-- [Syncplay](https://syncplay.pl/) / [github](https://github.com/Syncplay/syncplay)
+- [MPC-HC](https://github.com/clsid2/mpc-hc) / [windows]
+  - [MPC-BE](https://github.com/Aleksoid1978/MPC-BE) / [windows]
+- [Next Player](https://github.com/anilbeesetti/nextplayer) / [android]
+- [NipaPlay](https://nipaplay.aimes-soft.com/) / [github](https://github.com/AimesSoft/NipaPlay-Reload)
+- [Flyleaf](https://github.com/SuRGeoNix/Flyleaf) / [windows]
+- [Potplayer](https://potplayer.tv/) <Badge type="info" text="Freeware" />
+- [KMPlayer](https://www.kmplayer.com/) <Badge type="info" text="Freeware" />
 
 ## 录屏软件
 
