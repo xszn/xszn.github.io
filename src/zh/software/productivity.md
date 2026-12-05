@@ -173,6 +173,7 @@
 - [Speech Note](https://github.com/mkiol/dsnote) / [linux]
 - [Amical](https://amical.ai/) / [github](https://github.com/amicalhq/amical)
 - [minutes](https://www.useminutes.app/) / [cli] / [github](https://github.com/silverstein/minutes)
+- [Knovum](https://madebyzan.github.io/knovum/) - 本地优先知识管理与 AI 研究工作空间 / [github](https://github.com/madebyzan/knovum)
 
 ### 语音转文字软件 {#transcription-software}
 

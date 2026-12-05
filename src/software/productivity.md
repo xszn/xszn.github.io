@@ -172,8 +172,8 @@
 - [Speech Note](https://github.com/mkiol/dsnote) / [linux]
 - [Amical](https://amical.ai/) / [github](https://github.com/amicalhq/amical)
 - [minutes](https://www.useminutes.app/) / [cli] / [github](https://github.com/silverstein/minutes)
+- [Knovum](https://madebyzan.github.io/knovum/) - Local-First Knowledge Management & AI Research Workspace / [github](https://github.com/madebyzan/knovum)
 
-- [Knovum](https://github.com/madebyzan/knovum) - Local-first knowledge workspace, offline transcription with speaker labels, answers cite the source note / [apple] / [windows]
 ### Transcription software
 
 - [Handy](https://handy.computer/) / [github](https://github.com/cjpais/handy)
