@@ -7,15 +7,6 @@
 - [Veyon](https://veyon.io/) / [github](https://github.com/veyon/veyon)
 - [Shiguangschedule](https://sgschedule.jursin.top/) / [android] / [github](https://github.com/XingHeYuZhuan/shiguangschedule)
 
-## 间隔重复软件 {#spaced-repetition-software}
-
-### 闪卡软件 {#flashcard-software}
-
-- [Anki](https://apps.ankiweb.net/) / [github](https://github.com/ankitects/anki)
-- [Hashcards](https://github.com/eudoxia0/hashcards) / [web]
-- [Mnemosyne](https://mnemosyne-proj.org/) / [windows] / [github](https://github.com/mnemosyne-proj/mnemosyne)
-- [Repeater](https://shaankhosla.github.io/repeater/) / [cli] / [github](https://github.com/shaankhosla/repeater)
-
 ## 语言软件 {#language-software}
 
 ### 语法检查器 {#grammar-checkers}
@@ -75,6 +66,15 @@
 - [Neurite](https://neurite.network/) / [github](https://github.com/satellitecomponent/Neurite)
 - [Minder](https://appcenter.elementary.io/com.github.phase1geo.minder/) / [linux] / [github](https://github.com/phase1geo/Minder)
 - [Heimer](https://juzzlin.github.io/Heimer/) / [github](https://github.com/juzzlin/Heimer)
+
+## 间隔重复软件 {#spaced-repetition-software}
+
+### 闪卡软件 {#flashcard-software}
+
+- [Anki](https://apps.ankiweb.net/) / [github](https://github.com/ankitects/anki)
+- [Hashcards](https://github.com/eudoxia0/hashcards) / [web]
+- [Mnemosyne](https://mnemosyne-proj.org/) / [windows] / [github](https://github.com/mnemosyne-proj/mnemosyne)
+- [Repeater](https://shaankhosla.github.io/repeater/) / [cli] / [github](https://github.com/shaankhosla/repeater)
 
 ## 打字软件 {#typing-software}
 

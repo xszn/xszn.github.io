@@ -15,7 +15,7 @@
   - [NanaZip](https://nanazip.org/) - The 7-Zip derivative intended for the modern Windows experience / [windows] / [github](https://github.com/M2Team/NanaZip)
 - [PeaZip](https://peazip.github.io/) - Open, extract RAR TAR ZIP files / [github](https://github.com/peazip/PeaZip/)
 - [Keka](https://www.keka.io/) - The macOS & iOS file archiver / [apple] / [github](https://github.com/aonez/Keka)
-- [ZipXtract](https://github.com/WirelessAlien/ZipXtract) - A fully open-source Android application designed for comprehensive archive management / [android]
+- [ZipXtract](https://github.com/WirelessAlien/ZipXtract) / [android]
 
 ### [File transfer software](network#file-transfer-software)
 
@@ -28,7 +28,7 @@
 ## Input methods
 
 - [FlorisBoard](https://florisboard.org/) - A free and open-source keyboard for Android 8.0+ devices / [android] / [github](https://github.com/florisboard/florisboard)
-- [hallelujahIM](https://github.com/dongyuwei/hallelujahIM) - An intelligent English input method with auto-suggestions and spell check features
+- [hallelujahIM](https://github.com/dongyuwei/hallelujahIM) - An english input method with auto-suggestions and spell check features
 
 ### Chinese input methods
 
@@ -37,7 +37,7 @@
   - [Squirrel](https://github.com/rime/squirrel) - Rime for macOS / [apple]
   - [Trime](https://github.com/osfans/trime) - Rime IME for Android / [android]
 - [Fcitx 5](https://fcitx-im.org/wiki/Fcitx_5) - Next generation of fcitx / [linux] / [github](https://github.com/fcitx/fcitx5)
-  - [Fcitx5 For Android](https://fcitx5-android.github.io/en/) - Fcitx5 input method framework and engines ported to Android / [android] / [github](https://github.com/fcitx5-android/fcitx5-android)
+  - [Fcitx5 For Android](https://fcitx5-android.github.io/en/) / [android] / [github](https://github.com/fcitx5-android/fcitx5-android)
 - [YuyanIme](https://github.com/gurecn/YuyanIme) / [android]
 
 ## KMS Activators
@@ -107,7 +107,7 @@ Unfinished.
 - [Cockpit](https://yorben.me/cockpit) - Native macOS menu bar productivity HUD / [github](https://github.com/Yvsleyen00941/Cockpit)
 - [Tape](https://yorben.me/tape) - Stock ticker for macOS beside the Dock / [apple] / [github](https://github.com/Yvsleyen00941/Tape)
 - [Veil](https://yorben.me/veil/) - Freezes the whole screen except the one or two apps you are working in / [apple] / [github](https://github.com/Yvsleyen00941/Veil)
-- [Frostline](https://yorben.me/frostline/) - Snow piles up on top of your windows, and a little red snowplow comes to clear it / [github](https://github.com/Yvsleyen00941/Frostline)
+- [Frostline](https://yorben.me/frostline/) - Snow piles up on your windows. A little red plow comes to clear it / [github](https://github.com/Yvsleyen00941/Frostline)
 
 ### Windows utility
 

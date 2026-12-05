@@ -24,13 +24,15 @@
 ## Screencasting software
 
 - [OBS Studio](https://obsproject.com/) / [github](https://github.com/obsproject/obs-studio)
-- [OpenScreen](https://github.com/getopenscreen/openscreen)
+- [Recordly](https://recordly.dev/) / [github](https://github.com/webadderallorg/Recordly)
 - [Cap](https://cap.so/) / [github](https://github.com/CapSoftware/Cap)
 - [Screenity](https://screenity.io/) / [browser] / [github](https://github.com/alyssaxuu/screenity)
 - [asciinema](https://asciinema.org/) / [cli] / [github](https://github.com/asciinema/asciinema)
-- [Captura](https://mathewsachin.github.io/Captura/) / [windows] / [github](https://github.com/mathewsachin/captura)
-- [Recordly](https://recordly.dev/) / [github](https://github.com/webadderallorg/Recordly)
+- [OpenScreen](https://getopenscreen.com/) / [github](https://github.com/getopenscreen/openscreen)
 - [QuickRecorder](https://lihaoyun6.github.io/quickrecorder/) / [apple] / [github](https://github.com/lihaoyun6/QuickRecorder)
+- [BetterCapture](https://bettercapture.app/) / [apple] / [github](https://github.com/jsattler/BetterCapture)
+- [vokoscreenNG](https://linuxecke.volkoh.de/vokoscreen/vokoscreen.html) / [github](https://github.com/vkohaupt/vokoscreenNG)
+- [Capptivo](https://capptivo.com/) / [github](https://github.com/SECHAK-AG/capptivo)
 
 ## Video editing software
 

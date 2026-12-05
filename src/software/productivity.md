@@ -1,5 +1,31 @@
 # Productivity software
 
+## AI Chatbots
+
+### LLM inference engines
+
+- [Ollama](https://ollama.com/) / [github](https://github.com/ollama/ollama)
+- [llama.cpp](https://llama.app/) / [github](https://github.com/ggml-org/llama.cpp)
+  - [KoboldCpp](https://github.com/LostRuins/koboldcpp)
+- [Unsloth Studio](https://unsloth.ai/) / [github](https://github.com/unslothai/unsloth)
+- [LocalAI](https://localai.io/) / [github](https://github.com/mudler/localai)
+- [llamafile](https://docs.mozilla.ai/llamafile) / [github](https://github.com/mozilla-ai/llamafile)
+- [WebLLM](https://webllm.mlc.ai/) / [web] / [github](https://github.com/mlc-ai/web-llm)
+- [RWKV Runner](https://www.rwkv.com/) / [github](https://github.com/josStorer/RWKV-Runner)
+
+### LLM desktop clients
+
+- [LM Studio](https://lmstudio.ai/) / [github](https://github.com/lmstudio-ai)
+- [GPT4All](https://www.nomic.ai/gpt4all) / [github](https://github.com/nomic-ai/gpt4all)
+- [AnythingLLM](https://anythingllm.com/) / [github](https://github.com/Mintplex-Labs/anything-llm)
+- [Cherry Studio](https://cherryai.com/) / [github](https://github.com/CherryHQ/cherry-studio)
+- [Jan](https://www.jan.ai/) / [github](https://github.com/janhq/jan)
+  - [Atomic Chat](https://atomic.chat/) / [github](https://github.com/AtomicBot-ai/Atomic-Chat)
+- [AIChat](https://github.com/sigoden/aichat)
+- [Hermes Studio](https://hermes-studio.ai/) / [github](https://github.com/EKKOLearnAI/hermes-studio)
+- [Enchanted](https://github.com/gluonfield/enchanted) / [apple]
+- [Off Grid AI Mobile](https://getoffgridai.co/mobile/) - Offline AI chat, vision and speech-to-text on the phone / [github](https://github.com/off-grid-ai/OGAM)
+
 ## Automation software
 
 ### Auto clickers
@@ -83,6 +109,26 @@
 
 ### [Mind-mapping software](./educational#mind-mapping-software)
 
+## E-commerce software
+
+- [ShrinkWatch EU](https://emirmrkaljevic.github.io/shrinkwatch-eu/) - Unit prices and shrinkflation alerts for grocery web shops / [browser] / [github](https://github.com/emirmrkaljevic/shrinkwatch-eu)
+- [truediscount](https://emirmrkaljevic.github.io/truediscount/) - See the 30-day lowest price on any EU shop / [browser] / [github](https://github.com/emirmrkaljevic/truediscount)
+
+## Email clients
+
+- [Thunderbird](https://www.thunderbird.net/) / [github](https://github.com/thunderbird)
+  - [Betterbird](https://www.betterbird.eu/) / [github](https://github.com/Betterbird/)
+- [Mailspring](https://www.getmailspring.com/) / [github](https://github.com/foundry376/mailspring)
+- [Tuta Mail](https://tuta.com/) / [github](https://github.com/tutao/tutanota)
+- [FairEmail](https://email.faircode.eu/) / [android] / [github](https://github.com/m66b/fairemail)
+- [Kanmail](https://kanmail.io/) / [github](https://github.com/Oxygem/Kanmail)
+- [Matcha](https://matcha.email/) / [github](https://github.com/floatpane/matcha)
+- [Aerion](https://aerion.3df.io/) / [github](https://github.com/hkdb/aerion)
+- [Velo](https://velomail.app/) / [github](https://github.com/avihaymenahem/velo)
+- [Geary](https://wiki.gnome.org/Apps/Geary) / [linux] / [github](https://github.com/GNOME/geary)
+- [KMail](https://kontact.kde.org/components/kmail/) / [linux] / [github](https://github.com/kde/kmail)
+- [Claws Mail](https://claws-mail.org/) / [github](https://github.com/eworm-de/claws-mail)
+
 ## File conversion software
 
 - [File Converter](https://file-converter.io/) / [windows] / [github](https://github.com/Tichau/FileConverter)
@@ -120,31 +166,13 @@
 - [TaoSync](https://github.com/dr34m-cn/taosync)
 - [Sync-in](https://sync-in.com/) / [github](https://github.com/Sync-in/server)
 
-## AI Chatbots
+## OCR software
 
-### LLM inference engines
+- [Umi-ORC](https://github.com/hiroi-sora/Umi-OCR)
+- [Text Grab](https://textgrab.net/) / [windows] / [github](https://github.com/TheJoeFin/Text-Grab)
+- [NormCap](https://dynobo.github.io/normcap/) / [github](https://github.com/dynobo/normcap)
 
-- [Ollama](https://ollama.com/) / [github](https://github.com/ollama/ollama)
-- [llama.cpp](https://llama.app/) / [github](https://github.com/ggml-org/llama.cpp)
-  - [KoboldCpp](https://github.com/LostRuins/koboldcpp)
-- [Unsloth Studio](https://unsloth.ai/) / [github](https://github.com/unslothai/unsloth)
-- [LocalAI](https://localai.io/) / [github](https://github.com/mudler/localai)
-- [llamafile](https://docs.mozilla.ai/llamafile) / [github](https://github.com/mozilla-ai/llamafile)
-- [WebLLM](https://webllm.mlc.ai/) / [web] / [github](https://github.com/mlc-ai/web-llm)
-- [RWKV Runner](https://www.rwkv.com/) / [github](https://github.com/josStorer/RWKV-Runner)
-
-### LLM desktop clients
-
-- [LM Studio](https://lmstudio.ai/) / [github](https://github.com/lmstudio-ai)
-- [GPT4All](https://www.nomic.ai/gpt4all) / [github](https://github.com/nomic-ai/gpt4all)
-- [AnythingLLM](https://anythingllm.com/) / [github](https://github.com/Mintplex-Labs/anything-llm)
-- [Cherry Studio](https://cherryai.com/) / [github](https://github.com/CherryHQ/cherry-studio)
-- [Jan](https://www.jan.ai/) / [github](https://github.com/janhq/jan)
-  - [Atomic Chat](https://atomic.chat/) / [github](https://github.com/AtomicBot-ai/Atomic-Chat)
-- [AIChat](https://github.com/sigoden/aichat)
-- [Hermes Studio](https://hermes-studio.ai/) / [github](https://github.com/EKKOLearnAI/hermes-studio)
-- [Enchanted](https://github.com/gluonfield/enchanted) / [apple]
-- [Off Grid AI Mobile](https://getoffgridai.co/mobile/) - Offline AI chat, vision and speech-to-text on the phone / [github](https://github.com/off-grid-ai/OGAM)
+### [OCR translation software](#ocr-translation)
 
 ## Office suites
 
@@ -161,29 +189,6 @@
 - [Office Tool Plus](https://www.officetool.plus/) - A powerful and useful tool for Office deployments / [windows] / [github](https://github.com/YerongAI/Office-Tool)
 - [Mocreak](https://www.mocreak.com/) - A powerful tool for one-click Office installation / [windows] / [github](https://github.com/OdysseusYuan/Mocreak)
 - [Microsoft Office for macOS](https://alsyundawy.github.io/Microsoft-Office-For-MacOS/) - Installer for Microsoft Office for macOS / [apple] / [github](https://github.com/alsyundawy/Microsoft-Office-For-MacOS)
-
-## Speech recognition software
-
-### AI notetakers
-
-- [Meetily](https://meetily.ai/) / [github](https://github.com/Zackriya-Solutions/meetily)
-- [OpenWhispr](https://openwhispr.com/) / [github](https://github.com/OpenWhispr/openwhispr)
-- [Pluely](https://pluely.com/) / [github](https://github.com/iamsrikanthnani/pluely)
-- [Speech Note](https://github.com/mkiol/dsnote) / [linux]
-- [Amical](https://amical.ai/) / [github](https://github.com/amicalhq/amical)
-- [minutes](https://www.useminutes.app/) / [cli] / [github](https://github.com/silverstein/minutes)
-- [Knovum](https://madebyzan.github.io/knovum/) - Local-First Knowledge Management & AI Research Workspace / [github](https://github.com/madebyzan/knovum)
-
-### Transcription software
-
-- [Handy](https://handy.computer/) / [github](https://github.com/cjpais/handy)
-- [Vibe](https://thewh1teagle.github.io/vibe/) / [github](https://github.com/thewh1teagle/vibe)
-- [CapsWriter Offline](https://github.com/HaujetZhao/CapsWriter-Offline) / [windows]
-- [FluidVoice](https://altic.dev/fluid) / [apple] / [github](https://github.com/altic-dev/FluidVoice)
-- [OpenLess](https://openless.top/) / [github](https://github.com/Open-Less/openless)
-- [TypeWhisper](https://github.com/TypeWhisper/typewhisper-mac) / [apple]
-- [Voquill](https://voquill.com/dictation) / [github](https://github.com/voquill/voquill)
-- [LazyTyper](https://lazytyper.com/) / [github](https://github.com/oldcai/LazyTyper-releases)
 
 ## PDF software
 
@@ -216,6 +221,29 @@
 - [Pympress](https://pympress.github.io/) / [github](https://github.com/Cimbali/pympress)
 - [Okular](https://okular.kde.org/) / [github](https://github.com/KDE/okular)
 - [PdfViewer](https://github.com/GrapheneOS/PdfViewer) / [android]
+
+## Speech recognition software
+
+### AI notetakers
+
+- [Meetily](https://meetily.ai/) / [github](https://github.com/Zackriya-Solutions/meetily)
+- [OpenWhispr](https://openwhispr.com/) / [github](https://github.com/OpenWhispr/openwhispr)
+- [Pluely](https://pluely.com/) / [github](https://github.com/iamsrikanthnani/pluely)
+- [Speech Note](https://github.com/mkiol/dsnote) / [linux]
+- [Amical](https://amical.ai/) / [github](https://github.com/amicalhq/amical)
+- [minutes](https://www.useminutes.app/) / [cli] / [github](https://github.com/silverstein/minutes)
+- [Knovum](https://madebyzan.github.io/knovum/) - Local-First Knowledge Management & AI Research Workspace / [github](https://github.com/madebyzan/knovum)
+
+### Transcription software
+
+- [Handy](https://handy.computer/) / [github](https://github.com/cjpais/handy)
+- [Vibe](https://thewh1teagle.github.io/vibe/) / [github](https://github.com/thewh1teagle/vibe)
+- [CapsWriter Offline](https://github.com/HaujetZhao/CapsWriter-Offline) / [windows]
+- [FluidVoice](https://altic.dev/fluid) / [apple] / [github](https://github.com/altic-dev/FluidVoice)
+- [OpenLess](https://openless.top/) / [github](https://github.com/Open-Less/openless)
+- [TypeWhisper](https://github.com/TypeWhisper/typewhisper-mac) / [apple]
+- [Voquill](https://voquill.com/dictation) / [github](https://github.com/voquill/voquill)
+- [LazyTyper](https://lazytyper.com/) / [github](https://github.com/oldcai/LazyTyper-releases)
 
 ## Translation software
 
@@ -258,29 +286,3 @@
 
 - [pyVideoTrans](https://pyvideotrans.com/) / [windows] / [github](https://github.com/jianchang512/pyvideotrans)
 - [Caption Translator](https://github.com/cddqssc/Caption-Trans)
-
-## Email clients
-
-- [Thunderbird](https://www.thunderbird.net/) / [github](https://github.com/thunderbird)
-  - [Betterbird](https://www.betterbird.eu/) / [github](https://github.com/Betterbird/)
-- [Mailspring](https://www.getmailspring.com/) / [github](https://github.com/foundry376/mailspring)
-- [Tuta Mail](https://tuta.com/) / [github](https://github.com/tutao/tutanota)
-- [FairEmail](https://email.faircode.eu/) / [android] / [github](https://github.com/m66b/fairemail)
-- [Kanmail](https://kanmail.io/) / [github](https://github.com/Oxygem/Kanmail)
-- [Matcha](https://matcha.email/) / [github](https://github.com/floatpane/matcha)
-- [Aerion](https://aerion.3df.io/) / [github](https://github.com/hkdb/aerion)
-- [Velo](https://velomail.app/) / [github](https://github.com/avihaymenahem/velo)
-- [Geary](https://wiki.gnome.org/Apps/Geary) / [linux] / [github](https://github.com/GNOME/geary)
-- [KMail](https://kontact.kde.org/components/kmail/) / [linux] / [github](https://github.com/kde/kmail)
-- [Claws Mail](https://claws-mail.org/) / [github](https://github.com/eworm-de/claws-mail)
-
-## OCR software
-
-- [Umi-ORC](https://github.com/hiroi-sora/Umi-OCR)
-- [Text Grab](https://textgrab.net/) / [windows] / [github](https://github.com/TheJoeFin/Text-Grab)
-- [NormCap](https://dynobo.github.io/normcap/) / [github](https://github.com/dynobo/normcap)
-
-## E-commerce software
-
-- [ShrinkWatch EU](https://emirmrkaljevic.github.io/shrinkwatch-eu/) - Price per kg or litre and shrinkflation warnings on EU grocery shops / [browser] / [github](https://github.com/emirmrkaljevic/shrinkwatch-eu)
-- [truediscount](https://emirmrkaljevic.github.io/truediscount/) - Shows whether a sale on an EU shop is real by comparing it with the 30-day lowest price / [browser] / [github](https://github.com/emirmrkaljevic/truediscount)

@@ -1,5 +1,31 @@
 # 生产力软件 {#productivity-software}
 
+## AI 聊天机器人 {#ai-chatbots}
+
+### LLM 推理引擎 {#llm-inference-engines}
+
+- [Ollama](https://ollama.com/) / [github](https://github.com/ollama/ollama)
+- [llama.cpp](https://llama.app/) / [github](https://github.com/ggml-org/llama.cpp)
+  - [KoboldCpp](https://github.com/LostRuins/koboldcpp)
+- [Unsloth Studio](https://unsloth.ai/) / [github](https://github.com/unslothai/unsloth)
+- [LocalAI](https://localai.io/) / [github](https://github.com/mudler/localai)
+- [llamafile](https://docs.mozilla.ai/llamafile) / [github](https://github.com/mozilla-ai/llamafile)
+- [WebLLM](https://webllm.mlc.ai/) / [web] / [github](https://github.com/mlc-ai/web-llm)
+- [RWKV Runner](https://www.rwkv.com/) / [github](https://github.com/josStorer/RWKV-Runner)
+
+### LLM 桌面客户端 {#llm-desktop-clients}
+
+- [LM Studio](https://lmstudio.ai/) / [github](https://github.com/lmstudio-ai)
+- [GPT4All](https://www.nomic.ai/gpt4all) / [github](https://github.com/nomic-ai/gpt4all)
+- [AnythingLLM](https://anythingllm.com/) / [github](https://github.com/Mintplex-Labs/anything-llm)
+- [Cherry Studio](https://cherryai.com/) / [github](https://github.com/CherryHQ/cherry-studio)
+- [Jan](https://www.jan.ai/) / [github](https://github.com/janhq/jan)
+  - [Atomic Chat](https://atomic.chat/) / [github](https://github.com/AtomicBot-ai/Atomic-Chat)
+- [AIChat](https://github.com/sigoden/aichat)
+- [Hermes Studio](https://hermes-studio.ai/) / [github](https://github.com/EKKOLearnAI/hermes-studio)
+- [Enchanted](https://github.com/gluonfield/enchanted) / [apple]
+- [Off Grid AI Mobile](https://getoffgridai.co/mobile/) - 在手机上离线运行 AI 对话、图像理解和语音转文字 / [github](https://github.com/off-grid-ai/OGAM)
+
 ## 自动化软件 {#automation-software}
 
 ### 自动点击器 {#auto-clickers}
@@ -81,7 +107,27 @@
 - [Diagram as code](https://github.com/awslabs/diagram-as-code) / [cli]
 - [Tapnow Studio](https://github.com/chapterv/Tapnow-Studio-PP) / [web]
 
-### [思维导图软件](./educational#mind-mapping-software) {#mind-mapping-software}
+### [思维导图软件](/zh/software/educational.html#mind-mapping-software)
+
+## 电子商务软件 {#e-commerce-software}
+
+- [ShrinkWatch EU](https://emirmrkaljevic.github.io/shrinkwatch-eu/) - 在欧盟超市网站显示每公斤或每升单价 / [browser] / [github](https://github.com/emirmrkaljevic/shrinkwatch-eu)
+- [truediscount](https://emirmrkaljevic.github.io/truediscount/) - 在欧盟网店将促销价与过去 30 天最低价对比 / [browser] / [github](https://github.com/emirmrkaljevic/truediscount)
+
+## 电子邮件客户端 {#email-clients}
+
+- [Thunderbird](https://www.thunderbird.net/) / [github](https://github.com/thunderbird)
+  - [Betterbird](https://www.betterbird.eu/) / [github](https://github.com/Betterbird/)
+- [Mailspring](https://www.getmailspring.com/) / [github](https://github.com/foundry376/mailspring)
+- [Tuta Mail](https://tuta.com/) / [github](https://github.com/tutao/tutanota)
+- [FairEmail](https://email.faircode.eu/) / [android] / [github](https://github.com/m66b/fairemail)
+- [Kanmail](https://kanmail.io/) / [github](https://github.com/Oxygem/Kanmail)
+- [Matcha](https://matcha.email/) / [github](https://github.com/floatpane/matcha)
+- [Aerion](https://aerion.3df.io/) / [github](https://github.com/hkdb/aerion)
+- [Velo](https://velomail.app/) / [github](https://github.com/avihaymenahem/velo)
+- [Geary](https://wiki.gnome.org/Apps/Geary) / [linux] / [github](https://github.com/GNOME/geary)
+- [KMail](https://kontact.kde.org/components/kmail/) / [linux] / [github](https://github.com/kde/kmail)
+- [Claws Mail](https://claws-mail.org/) / [github](https://github.com/eworm-de/claws-mail)
 
 ## 文件转换工具 {#file-conversion-software}
 
@@ -120,31 +166,13 @@
 - [TaoSync](https://github.com/dr34m-cn/taosync)
 - [Sync-in](https://sync-in.com/) / [github](https://github.com/Sync-in/server)
 
-## AI 聊天机器人 {#ai-chatbots}
+## OCR 软件 {#ocr-software}
 
-### LLM 推理引擎 {#llm-inference-engines}
+- [Umi-OCR](https://github.com/hiroi-sora/Umi-OCR)
+- [Text Grab](https://textgrab.net/) / [windows] / [github](https://github.com/TheJoeFin/Text-Grab)
+- [NormCap](https://dynobo.github.io/normcap/) / [github](https://github.com/dynobo/normcap)
 
-- [Ollama](https://ollama.com/) / [github](https://github.com/ollama/ollama)
-- [llama.cpp](https://llama.app/) / [github](https://github.com/ggml-org/llama.cpp)
-  - [KoboldCpp](https://github.com/LostRuins/koboldcpp)
-- [Unsloth Studio](https://unsloth.ai/) / [github](https://github.com/unslothai/unsloth)
-- [LocalAI](https://localai.io/) / [github](https://github.com/mudler/localai)
-- [llamafile](https://docs.mozilla.ai/llamafile) / [github](https://github.com/mozilla-ai/llamafile)
-- [WebLLM](https://webllm.mlc.ai/) / [web] / [github](https://github.com/mlc-ai/web-llm)
-- [RWKV Runner](https://www.rwkv.com/) / [github](https://github.com/josStorer/RWKV-Runner)
-
-### LLM 桌面客户端 {#llm-desktop-clients}
-
-- [LM Studio](https://lmstudio.ai/) / [github](https://github.com/lmstudio-ai)
-- [GPT4All](https://www.nomic.ai/gpt4all) / [github](https://github.com/nomic-ai/gpt4all)
-- [AnythingLLM](https://anythingllm.com/) / [github](https://github.com/Mintplex-Labs/anything-llm)
-- [Cherry Studio](https://cherryai.com/) / [github](https://github.com/CherryHQ/cherry-studio)
-- [Jan](https://www.jan.ai/) / [github](https://github.com/janhq/jan)
-  - [Atomic Chat](https://atomic.chat/) / [github](https://github.com/AtomicBot-ai/Atomic-Chat)
-- [AIChat](https://github.com/sigoden/aichat)
-- [Hermes Studio](https://hermes-studio.ai/) / [github](https://github.com/EKKOLearnAI/hermes-studio)
-- [Enchanted](https://github.com/gluonfield/enchanted) / [apple]
-- [Off Grid AI Mobile](https://getoffgridai.co/mobile/) - 在手机上离线运行 AI 对话、图像理解和语音转文字 / [github](https://github.com/off-grid-ai/OGAM)
+### [OCR 翻译软件](#ocr-translation) {#ocr-translation-software}
 
 ## 办公套件 {#office-suites}
 
@@ -163,30 +191,7 @@
 - [Microsoft Office for macOS](https://alsyundawy.github.io/Microsoft-Office-For-MacOS/) - 适用于 macOS 的 Microsoft Office 安装程序
   / [apple] / [github](https://github.com/alsyundawy/Microsoft-Office-For-MacOS)
 
-## 语音识别软件 {#speech-recognition-software}
-
-### 会议助手 {#ai-notetakers}
-
-- [Meetily](https://meetily.ai/) / [github](https://github.com/Zackriya-Solutions/meetily)
-- [OpenWhispr](https://openwhispr.com/) / [github](https://github.com/OpenWhispr/openwhispr)
-- [Pluely](https://pluely.com/) / [github](https://github.com/iamsrikanthnani/pluely)
-- [Speech Note](https://github.com/mkiol/dsnote) / [linux]
-- [Amical](https://amical.ai/) / [github](https://github.com/amicalhq/amical)
-- [minutes](https://www.useminutes.app/) / [cli] / [github](https://github.com/silverstein/minutes)
-- [Knovum](https://madebyzan.github.io/knovum/) - 本地优先知识管理与 AI 研究工作空间 / [github](https://github.com/madebyzan/knovum)
-
-### 语音转文字软件 {#transcription-software}
-
-- [Handy](https://handy.computer/) / [github](https://github.com/cjpais/handy)
-- [Vibe](https://thewh1teagle.github.io/vibe/) / [github](https://github.com/thewh1teagle/vibe)
-- [CapsWriter Offline](https://github.com/HaujetZhao/CapsWriter-Offline) / [windows]
-- [FluidVoice](https://altic.dev/fluid) / [apple] / [github](https://github.com/altic-dev/FluidVoice)
-- [OpenLess](https://openless.top/) / [github](https://github.com/Open-Less/openless)
-- [TypeWhisper](https://github.com/TypeWhisper/typewhisper-mac) / [apple]
-- [Voquill](https://voquill.com/dictation) / [github](https://github.com/voquill/voquill)
-- [LazyTyper](https://lazytyper.com/) / [github](https://github.com/oldcai/LazyTyper-releases)
-
-## PDF 软件 {#pdf-sofware}
+## PDF 软件 {#pdf-software}
 
 ### PDF 转换器 {#pdf-converters}
 
@@ -217,6 +222,29 @@
 - [Pympress](https://pympress.github.io/) / [github](https://github.com/Cimbali/pympress)
 - [Okular](https://okular.kde.org/) / [github](https://github.com/KDE/okular)
 - [PdfViewer](https://github.com/GrapheneOS/PdfViewer) / [android]
+
+## 语音识别软件 {#speech-recognition-software}
+
+### 会议助手 {#ai-notetakers}
+
+- [Meetily](https://meetily.ai/) / [github](https://github.com/Zackriya-Solutions/meetily)
+- [OpenWhispr](https://openwhispr.com/) / [github](https://github.com/OpenWhispr/openwhispr)
+- [Pluely](https://pluely.com/) / [github](https://github.com/iamsrikanthnani/pluely)
+- [Speech Note](https://github.com/mkiol/dsnote) / [linux]
+- [Amical](https://amical.ai/) / [github](https://github.com/amicalhq/amical)
+- [minutes](https://www.useminutes.app/) / [cli] / [github](https://github.com/silverstein/minutes)
+- [Knovum](https://madebyzan.github.io/knovum/) - 本地优先知识管理与 AI 研究工作空间 / [github](https://github.com/madebyzan/knovum)
+
+### 语音转文字软件 {#transcription-software}
+
+- [Handy](https://handy.computer/) / [github](https://github.com/cjpais/handy)
+- [Vibe](https://thewh1teagle.github.io/vibe/) / [github](https://github.com/thewh1teagle/vibe)
+- [CapsWriter Offline](https://github.com/HaujetZhao/CapsWriter-Offline) / [windows]
+- [FluidVoice](https://altic.dev/fluid) / [apple] / [github](https://github.com/altic-dev/FluidVoice)
+- [OpenLess](https://openless.top/) / [github](https://github.com/Open-Less/openless)
+- [TypeWhisper](https://github.com/TypeWhisper/typewhisper-mac) / [apple]
+- [Voquill](https://voquill.com/dictation) / [github](https://github.com/voquill/voquill)
+- [LazyTyper](https://lazytyper.com/) / [github](https://github.com/oldcai/LazyTyper-releases)
 
 ## 翻译软件 {#translation-software}
 
@@ -259,29 +287,3 @@
 
 - [pyVideoTrans](https://pyvideotrans.com/) / [windows] / [github](https://github.com/jianchang512/pyvideotrans)
 - [Caption Translator](https://github.com/cddqssc/Caption-Trans)
-
-## 电子邮件客户端 {#email-clients}
-
-- [Thunderbird](https://www.thunderbird.net/) / [github](https://github.com/thunderbird)
-  - [Betterbird](https://www.betterbird.eu/) / [github](https://github.com/Betterbird/)
-- [Mailspring](https://www.getmailspring.com/) / [github](https://github.com/foundry376/mailspring)
-- [Tuta Mail](https://tuta.com/) / [github](https://github.com/tutao/tutanota)
-- [FairEmail](https://email.faircode.eu/) / [android] / [github](https://github.com/m66b/fairemail)
-- [Kanmail](https://kanmail.io/) / [github](https://github.com/Oxygem/Kanmail)
-- [Matcha](https://matcha.email/) / [github](https://github.com/floatpane/matcha)
-- [Aerion](https://aerion.3df.io/) / [github](https://github.com/hkdb/aerion)
-- [Velo](https://velomail.app/) / [github](https://github.com/avihaymenahem/velo)
-- [Geary](https://wiki.gnome.org/Apps/Geary) / [linux] / [github](https://github.com/GNOME/geary)
-- [KMail](https://kontact.kde.org/components/kmail/) / [linux] / [github](https://github.com/kde/kmail)
-- [Claws Mail](https://claws-mail.org/) / [github](https://github.com/eworm-de/claws-mail)
-
-## OCR 软件 {#ocr-software}
-
-- [Umi-ORC](https://github.com/hiroi-sora/Umi-OCR)
-- [Text Grab](https://textgrab.net/) / [windows] / [github](https://github.com/TheJoeFin/Text-Grab)
-- [NormCap](https://dynobo.github.io/normcap/) / [github](https://github.com/dynobo/normcap)
-
-## 电子商务软件 {#e-commerce-software}
-
-- [ShrinkWatch EU](https://emirmrkaljevic.github.io/shrinkwatch-eu/) - 在欧盟超市网站显示每公斤或每升单价 / [browser] / [github](https://github.com/emirmrkaljevic/shrinkwatch-eu)
-- [truediscount](https://emirmrkaljevic.github.io/truediscount/) - 在欧盟网店将促销价与过去 30 天最低价对比 / [browser] / [github](https://github.com/emirmrkaljevic/truediscount)
