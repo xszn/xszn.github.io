@@ -245,6 +245,7 @@
 - [TypeWhisper](https://github.com/TypeWhisper/typewhisper-mac) / [apple]
 - [Voquill](https://voquill.com/dictation) / [github](https://github.com/voquill/voquill)
 - [LazyTyper](https://lazytyper.com/) / [github](https://github.com/oldcai/LazyTyper-releases)
+- [Plainsay](https://plainsay.app/) / [apple] / [github](https://github.com/conrader/plainsay)
 
 ## 翻译软件 {#translation-software}
 
