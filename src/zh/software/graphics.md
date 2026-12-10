@@ -32,6 +32,7 @@
 - [Inkscape](https://inkscape.org/) / [gitlab](https://gitlab.com/inkscape/inkscape)
 - [GodSVG](https://www.godsvg.com/) / [github](https://github.com/MewPurPur/GodSVG)
 - [Glaxnimate](https://glaxnimate.org/) / [github](https://github.com/KDE/glaxnimate)
+- [TrueDraft CAD](https://www.truedraftcad.com/) - 开源浏览器 2D/3D 户型 CAD 工作室，支持 DXF、比例 PDF、OBJ 与 3D 打印 STL 导出 / [web] / [github](https://github.com/truedraftcad/truedraft-cad)
 
 ## 图片查看器 {#image-viewers}
 
