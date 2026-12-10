@@ -32,6 +32,7 @@
 - [Inkscape](https://inkscape.org/) / [gitlab](https://gitlab.com/inkscape/inkscape)
 - [GodSVG](https://www.godsvg.com/) / [github](https://github.com/MewPurPur/GodSVG)
 - [Glaxnimate](https://glaxnimate.org/) / [github](https://github.com/KDE/glaxnimate)
+- [TrueDraft CAD](https://www.truedraftcad.com/) - Open-source browser 2D/3D floor plan CAD studio with DXF, scaled PDF, OBJ, and 3D-print STL exports / [web] / [github](https://github.com/truedraftcad/truedraft-cad)
 
 ## Image viewers
 
