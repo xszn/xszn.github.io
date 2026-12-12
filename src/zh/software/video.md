@@ -30,8 +30,12 @@
 - [asciinema](https://asciinema.org/) / [cli] / [github](https://github.com/asciinema/asciinema)
 - [OpenScreen](https://getopenscreen.com/) / [github](https://github.com/getopenscreen/openscreen)
 - [QuickRecorder](https://lihaoyun6.github.io/quickrecorder/) / [apple] / [github](https://github.com/lihaoyun6/QuickRecorder)
+- [Kooha](https://github.com/SeaDve/Kooha) - 优雅地录制您的屏幕 / [linux]
+- [Clipy](https://clipy.online/) - 面向人类与 AI 智能体的原生 AI 屏幕录制工具 / [github](https://github.com/clipy-recorder/clipy)
 - [BetterCapture](https://bettercapture.app/) / [apple] / [github](https://github.com/jsattler/BetterCapture)
 - [vokoscreenNG](https://linuxecke.volkoh.de/vokoscreen/vokoscreen.html) / [github](https://github.com/vkohaupt/vokoscreenNG)
+- [wcap](https://github.com/mmozeiko/wcap) / [windows]
+- [t-rec](https://github.com/sassman/t-rec-rs) - 可生成用于网页动画 GIF 图像
 - [Capptivo](https://capptivo.com/) / [github](https://github.com/SECHAK-AG/capptivo)
 
 ## 视频编辑软件 {#video-editing-software}

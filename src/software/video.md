@@ -30,8 +30,12 @@
 - [asciinema](https://asciinema.org/) / [cli] / [github](https://github.com/asciinema/asciinema)
 - [OpenScreen](https://getopenscreen.com/) / [github](https://github.com/getopenscreen/openscreen)
 - [QuickRecorder](https://lihaoyun6.github.io/quickrecorder/) / [apple] / [github](https://github.com/lihaoyun6/QuickRecorder)
+- [Kooha](https://github.com/SeaDve/Kooha) - Elegantly record your screen / [linux]
+- [Clipy](https://clipy.online/) - AI-Native Screen Recorder for People and AI Agents / [github](https://github.com/clipy-recorder/clipy)
 - [BetterCapture](https://bettercapture.app/) / [apple] / [github](https://github.com/jsattler/BetterCapture)
 - [vokoscreenNG](https://linuxecke.volkoh.de/vokoscreen/vokoscreen.html) / [github](https://github.com/vkohaupt/vokoscreenNG)
+- [wcap](https://github.com/mmozeiko/wcap) / [windows]
+- [t-rec](https://github.com/sassman/t-rec-rs) - It can generate GIF images for web animations
 - [Capptivo](https://capptivo.com/) / [github](https://github.com/SECHAK-AG/capptivo)
 
 ## Video editing software
