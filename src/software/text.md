@@ -98,6 +98,7 @@
 - [Left](https://hundredrabbits.itch.io/left) / [github](https://github.com/hundredrabbits/Left)
 - [Sakura Editor](https://sakura-editor.github.io/) / [github](https://github.com/sakura-editor/sakura)
 - [SubEthaEdit](https://subethaedit.net/) / [apple] / [github](https://github.com/subethaedit/SubEthaEdit)
+- [Textida](https://textida.nks-hub.cz/en/) / [github](https://github.com/nks-hub/textida)
 
 ### Markdown editors
 
