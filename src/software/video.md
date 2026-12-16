@@ -42,11 +42,15 @@
 
 - [CapCut](https://opencut.app/) / [web] / [github](https://github.com/opencut-app/opencut)
 - [LosslessCut](https://losslesscut.app/) / [github](https://github.com/mifi/lossless-cut)
+- [Concat](https://concatapp.com/) - CapCut alternatives / [github](https://github.com/jub0t/Concat)
+- [FilmCraft](https://getartcraft.com/apps/filmcraft) / [github](https://github.com/storytold/filmcraft)
 - [Shotcut](https://www.shotcut.org/) / [github](https://github.com/mltframework/shotcut)
+- [Palmier Pro](https://www.palmier.io/) / [apple] / [github](https://github.com/palmier-io/palmier-pro)
 - [OpenShot](https://www.openshot.org/) / [github](https://github.com/OpenShot/openshot-qt)
 - [Kdenlive](https://kdenlive.org/) / [github](https://github.com/kde/kdenlive)
+- [FreeCut](https://www.freecut.net/) / [web] / [github](https://github.com/walterlow/freecut)
+- [LibreCuts](https://tharunbirla.github.io/LibreCuts/) / [android] / [github](https://github.com/tharunbirla/LibreCuts)
 - [Beutl](https://beutl.beditor.net/) / [github](https://github.com/b-editor/beutl)
-- [Palmier Pro](https://www.palmier.io/) / [apple] / [github](https://github.com/palmier-io/palmier-pro)
 
 ## Subtitle editors
 
