@@ -54,7 +54,13 @@
 
 ## 字幕编辑器 {#subtitle-editors}
 
-- [字幕去除器](https://github.com/YaoFANGUK/video-subtitle-remover), [字幕提取器](https://github.com/YaoFANGUK/video-subtitle-extractor)
+- [Subtitle Edit](https://www.nikse.dk/subtitleedit) / [github](https://github.com/subtitleedit/subtitleedit)
+- [Aegisub](https://aegisub.org/) / [github](https://github.com/TypesettingTools/Aegisub)
+- [Tero Subtitler](https://uruworks.net/) / [github](https://github.com/URUWorks/TeroSubtitler)
+- [Jubler Subtitle Εditor](https://jubler.org/) / [github](https://github.com/teras/Jubler)
+- [Subtitle Composer](https://subtitlecomposer.kde.org/) / [github](https://github.com/kde/subtitlecomposer)
+- [subtle](https://github.com/the-dissidents/subtle)
+- [Subtitld](https://subtitld.org/) / [github](https://github.com/Subtitld/subtitld)
 
 ## 视频超分辨率 {#video-super-resolution}
 
