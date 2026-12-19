@@ -24,8 +24,8 @@
 - [Seelen UI](https://seelen.io/) - Customize your Windows desktop / [windows] / [github](https://github.com/eythaann/seelen-ui)
 - [Rainmeter](https://www.rainmeter.net/) - Desktop customization tool / [windows] / [github](https://github.com/rainmeter/rainmeter)
 - [Cairo](https://cairodesktop.com/) - A customizable, intuitive desktop environment for Windows / [windows] / [github](https://github.com/cairoshell/cairoshell)
-- [Mohnish Island](https://mohnish-ydv.github.io/mohnish-island/)  - Dynamic Island-style live activities pill for Android / [android] / [github](https://github.com/mohnish-ydv/mohnish-island)
--
+- [Mohnish Island](https://mohnish-ydv.github.io/mohnish-island/) - Dynamic Island for Android / [android] / [github](https://github.com/mohnish-ydv/mohnish-island)
+
 ## Input methods
 
 - [FlorisBoard](https://florisboard.org/) - A free and open-source keyboard for Android 8.0+ devices / [android] / [github](https://github.com/florisboard/florisboard)
