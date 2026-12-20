@@ -71,6 +71,7 @@
 
 - [Upscayl](https://upscayl.org/) / [github](https://github.com/upscayl/upscayl)
 - [Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) / [windows]
+- [Final2x](https://github.com/EutropicAI/Final2x)
 - [chaiNNer](https://chainner.app/) / [github](https://github.com/chaiNNer-org/chaiNNer)
 - [RealSR-NCNN-Android](https://github.com/tumuyan/RealSR-NCNN-Android) / [android]
 - [Real-ESRGAN GUI](https://akarin.dev/realesrgan-gui/) / [github](https://github.com/TransparentLC/realesrgan-gui)

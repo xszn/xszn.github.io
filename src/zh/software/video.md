@@ -64,8 +64,10 @@
 
 ## 视频超分辨率 {#video-super-resolution}
 
-- Waifu2x-Extension-GUI / [windows] / [github](https://github.com/AaronFeng753/Waifu2x-Extension-GUI)
-- Real-ESRGAN / [github](https://github.com/xinntao/Real-ESRGAN), [Real-ESRGAN GUI](https://akarin.dev/realesrgan-gui/) / [github](https://github.com/TransparentLC/realesrgan-gui)
 - [Video2x](https://docs.video2x.org/) / [github](https://github.com/k4yt3x/video2x)
-- REAL Video Enhancer / [github](https://github.com/TNTwise/REAL-Video-Enhancer)
-- RealSR-NCNN-Android / [android] / [github](https://github.com/tumuyan/RealSR-NCNN-Android)
+- [Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) / [windows]
+- [REAL Video Enhancer](https://github.com/TNTwise/REAL-Video-Enhancer)
+- [RealSR-NCNN-Android](https://github.com/tumuyan/RealSR-NCNN-Android) / [android]
+- [Real-ESRGAN GUI](https://akarin.dev/realesrgan-gui/) / [github](https://github.com/TransparentLC/realesrgan-gui)
+- [VSET](https://github.com/NangInShell/VSET) / [windows]
+- [Free AI Video Upscaler](https://free.upscaler.video/) / [web] / [github](https://github.com/sb2702/free-ai-video-upscaler)
