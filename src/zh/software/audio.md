@@ -1,8 +1,24 @@
 # 音频软件 {#audio-software}
 
-## 音乐播放器 {#music-players}
+## 音频编辑器 {#audio-editors}
 
-<!-- - [Navidrome](https://www.navidrome.org/) / [github](https://github.com/navidrome/navidrome/) -->
+- [Audacity](https://www.audacityteam.org/) / [github](https://github.com/audacity/audacity)
+- [AudioMass](https://audiomass.co/) / [web] / [github](https://github.com/pkalogiros/audiomass)
+- [ocenaudiso](https://www.ocenaudio.com/) - Easy, fast and powerful audio editor <Badge type="info" text="Freeware" />
+- [Tenacity](https://tenacityaudio.org/) / [github](https://github.com/tenacityteam/tenacity)
+
+### 数字音频工作站 {#digital-audio-workstation-software}
+
+- [VoiceStudio](https://voicestudio.sh/) / [github](https://github.com/debpalash/VoiceStudio)
+- [LMMS](https://lmms.io/) / [github](https://github.com/lmms/lmms)
+- [Ardour](https://ardour.org/) / [github](https://github.com/Ardour/ardour)
+- [Giada](https://www.giadamusic.com/) / [github](https://github.com/monocasual/giada)
+- [openDAW](https://opendaw.studio/) / [web] / [github](https://github.com/andremichelle/openDAW)
+- [GridSound](https://gridsound.com/) / [web] / [github](https://github.com/gridsound/daw)
+- [MAGDA](https://magda.land/) / [github](https://github.com/Conceptual-Machines/magda-core)
+- [Zrythm](https://www.zrythm.org/) / [gitlab](https://gitlab.zrythm.org/zrythm/zrythm-web)
+
+## 音乐播放器 {#music-players}
 
 ### 本地音乐播放器 {#local-music-players}
 
@@ -44,33 +60,16 @@
 - [Bloomee](https://bloomeex.org/bloomeetunes/) / [github](https://github.com/HemantKArya/BloomeeTunes)
 - [Folia](https://folia-site.vercel.app/) / [github](https://github.com/chthollyphile/folia-major)
 
-## 音频编辑器 {#audio-editors}
-
-- [Audacity](https://www.audacityteam.org/) / [github](https://github.com/audacity/audacity)
-- [AudioMass](https://audiomass.co/) / [web] / [github](https://github.com/pkalogiros/audiomass)
-- [ocenaudiso](https://www.ocenaudio.com/) - Easy, fast and powerful audio editor <Badge type="info" text="Freeware" />
-- [Tenacity](https://tenacityaudio.org/) / [github](https://github.com/tenacityteam/tenacity)
-
-### 数字音频工作站 {#digital-audio-workstation-software}
-
-- [LMMS](https://lmms.io/) / [github](https://github.com/lmms/lmms)
-- [Ardour](https://ardour.org/) / [github](https://github.com/Ardour/ardour)
-- [Giada](https://www.giadamusic.com/) / [github](https://github.com/monocasual/giada)
-- [openDAW](https://opendaw.studio/) / [web] / [github](https://github.com/andremichelle/openDAW)
-- [GridSound](https://gridsound.com/) / [web] / [github](https://github.com/gridsound/daw)
-- [MAGDA](https://magda.land/) / [github](https://github.com/Conceptual-Machines/magda-core)
-- [Zrythm](https://www.zrythm.org/) / [gitlab](https://gitlab.zrythm.org/zrythm/zrythm-web)
-
-## 声音增强器 {#sound-boosters}
-
-- [FxSound](https://www.fxsound.com/) / [windows] / [github](https://github.com/fxsound2/fxsound-app)
-- [BoostX](https://github.com/AumGupta/BoostX) / [android]
-
 ## 音乐人声分离 {#music-source-separation}
 
 - [Ultimate Vocal Remover](https://ultimatevocalremover.com/) / [github](https://github.com/Anjok07/ultimatevocalremovergui)
 - [Music Source Separation Training](https://github.com/ZFTurbo/Music-Source-Separation-Training)
 - [MSST-WebUI](https://github.com/SUC-DriverOld/MSST-WebUI)
+
+## 声音增强器 {#sound-boosters}
+
+- [FxSound](https://www.fxsound.com/) / [windows] / [github](https://github.com/fxsound2/fxsound-app)
+- [BoostX](https://github.com/AumGupta/BoostX) / [android]
 
 ## 音量控制器 {#volume-controllers}
 

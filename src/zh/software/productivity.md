@@ -228,6 +228,7 @@
 
 - [Meetily](https://meetily.ai/) / [github](https://github.com/Zackriya-Solutions/meetily)
 - [OpenWhispr](https://openwhispr.com/) / [github](https://github.com/OpenWhispr/openwhispr)
+- [anarlog](https://anarlog.so/) / [github](https://github.com/fastrepl/anarlog)
 - [Pluely](https://pluely.com/) / [github](https://github.com/iamsrikanthnani/pluely)
 - [Speech Note](https://github.com/mkiol/dsnote) / [linux]
 - [Amical](https://amical.ai/) / [github](https://github.com/amicalhq/amical)

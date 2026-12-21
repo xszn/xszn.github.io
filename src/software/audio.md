@@ -9,6 +9,7 @@
 
 ### Digital audio workstation software
 
+- [VoiceStudio](https://voicestudio.sh/) / [github](https://github.com/debpalash/VoiceStudio)
 - [LMMS](https://lmms.io/) / [github](https://github.com/lmms/lmms)
 - [Ardour](https://ardour.org/) / [github](https://github.com/Ardour/ardour)
 - [Giada](https://www.giadamusic.com/) / [github](https://github.com/monocasual/giada)
@@ -59,22 +60,16 @@
 - [Bloomee](https://bloomeex.org/bloomeetunes/) / [github](https://github.com/HemantKArya/BloomeeTunes)
 - [Folia](https://folia-site.vercel.app/) / [github](https://github.com/chthollyphile/folia-major)
 
-## Sound boosters
-
-- [FxSound](https://www.fxsound.com/) / [windows] / [github](https://github.com/fxsound2/fxsound-app)
-- [BoostX](https://github.com/AumGupta/BoostX) / [android]
-<!-- - https://github.com/HoerTech-gGmbH/openMHA -->
-
-<!-- ## Sound limiter
-- https://github.com/wwmm/easyeffects
-- https://github.com/noisetorch/noisetorch -->
-
 ## Music Source Separation
 
 - [Ultimate Vocal Remover](https://ultimatevocalremover.com/) / [github](https://github.com/Anjok07/ultimatevocalremovergui)
 - [Music Source Separation Training](https://github.com/ZFTurbo/Music-Source-Separation-Training)
 - [MSST-WebUI](https://github.com/SUC-DriverOld/MSST-WebUI)
-<!-- https://github.com/jamiepine/voicebox -->
+
+## Sound boosters
+
+- [FxSound](https://www.fxsound.com/) / [windows] / [github](https://github.com/fxsound2/fxsound-app)
+- [BoostX](https://github.com/AumGupta/BoostX) / [android]
 
 ## Volume controllers
 
