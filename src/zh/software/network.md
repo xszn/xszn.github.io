@@ -89,6 +89,7 @@
   - [Zephyron](https://github.com/NineUPFLOW/Zephyron) / [windows]
 - [Shadowsocks](https://shadowsocks.org/) / [Indexes](https://shadowsocks.org/doc/getting-started.html#gui-clients) / [github](https://github.com/shadowsocks)
   - [Shadowsocks for Android](https://github.com/shadowsocks/shadowsocks-android) / [android]
+- [Proxy Workbench](https://davidvoitenko.github.io/proxy-workbench/) / [github](https://github.com/DavidVoitenko/proxy-workbench)
 
 ## 远程管理软件 {#remote-administration-software}
 
