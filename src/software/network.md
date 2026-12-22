@@ -89,6 +89,7 @@
   - [Zephyron](https://github.com/NineUPFLOW/Zephyron) - Windows client that also runs Zapret desync / [windows]
 - [Shadowsocks](https://shadowsocks.org/) / [Indexes](https://shadowsocks.org/doc/getting-started.html#gui-clients) / [github](https://github.com/shadowsocks)
   - [Shadowsocks for Android](https://github.com/shadowsocks/shadowsocks-android) / [android]
+- [Proxy Workbench](https://davidvoitenko.github.io/proxy-workbench/) - Finds public proxies, checks them against your site and rotates the working ones on one local port / [github](https://github.com/DavidVoitenko/proxy-workbench)
 
 ## Remote administration software
 
