@@ -213,7 +213,7 @@
 - [PDF4QT](https://jakubmelka.github.io/) / [github](https://github.com/JakubMelka/PDF4QT)
 - [Every PDF](https://github.com/DDULDDUCK/every-pdf)
 - [Open PDF Studio](https://github.com/OpenAEC-Foundation/open-pdf-studio)
-- [PDF Redaction Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) - 零上传浏览器端本地检测器与 MIT 命令行工具，基于 25 个确定性样本排查 PDF 黑框假涂黑背后的底层文本、XMP 元数据与修订历史泄露 / [web] / [github](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark)
+- [PDF Redaction Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) - 免费的本地 PDF 脱敏与隐藏元数据检测工具 / [web] / [github](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark)
 
 ### PDF 查看器 {#pdf-viewers}
 

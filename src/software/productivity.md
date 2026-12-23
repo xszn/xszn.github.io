@@ -213,7 +213,7 @@
 - [PDF4QT](https://jakubmelka.github.io/) / [github](https://github.com/JakubMelka/PDF4QT)
 - [Every PDF](https://github.com/DDULDDUCK/every-pdf)
 - [Open PDF Studio](https://github.com/OpenAEC-Foundation/open-pdf-studio)
-- [PDF Redaction Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) - Zero-upload client-side browser checker and MIT CLI that detects underlying text streams, XMP metadata, and incremental revision leaks behind black-box PDF redactions across 25 deterministic fixtures / [web] / [github](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark)
+- [PDF Redaction Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) - Free Local PDF Redaction & Hidden Metadata Checker / [web] / [github](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark)
 
 ### PDF viewers
 
