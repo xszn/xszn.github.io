@@ -67,7 +67,7 @@
 - [Flow Launcher](https://www.flowlauncher.com/) - Quick File Search & App Launcher for Windows / [windows] / [github](https://github.com/Flow-Launcher/Flow.Launcher)
 - [GeekDesk](https://github.com/BookerLiu/GeekDesk) - Small, beautiful desktop quickstart management tool / [windows]
 - [Desk Tidy](https://github.com/sqmw/desk_tidy) - Windows desktop organizer / [windows]
-- [Lume](https://protagonistlabs.app/lume/?utm_source=xingshu&utm_medium=listing&utm_campaign=growth-2026-12) - Keyboard app launcher for Windows 11, themed in CSS / [windows] / [github](https://github.com/limburatorul/lume)
+- [Lume](https://protagonistlabs.app/lume/) - App Launcher for Windows 11 / [windows] / [github](https://github.com/limburatorul/lume)
 
 ### Full-text search software
 
@@ -129,7 +129,7 @@
 - [Geary](https://wiki.gnome.org/Apps/Geary) / [linux] / [github](https://github.com/GNOME/geary)
 - [KMail](https://kontact.kde.org/components/kmail/) / [linux] / [github](https://github.com/kde/kmail)
 - [Claws Mail](https://claws-mail.org/) / [github](https://github.com/eworm-de/claws-mail)
-- [Mail Labs](https://protagonistlabs.app/maillabs/?utm_source=xingshu&utm_medium=listing&utm_campaign=growth-2026-12) / [windows] / [linux] / [github](https://github.com/limburatorul/mail-labs)
+- [Mail Labs](https://protagonistlabs.app/maillabs/) / [github](https://github.com/limburatorul/mail-labs)
 
 ## File conversion software
 
