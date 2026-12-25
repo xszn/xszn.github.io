@@ -83,6 +83,7 @@
 - [TestDisk](https://www.cgsecurity.org/wiki/TestDisk) / [github](https://github.com/cgsecurity/testdisk)
 - [GParted](https://gparted.org/) / [linux] / [github](https://github.com/GNOME/gparted)
 - [KDE Partition Manager](https://apps.kde.org/partitionmanager/) / [linux] / [github](https://github.com/KDE/partitionmanager)
+- [Disk Labs](https://protagonistlabs.app/disklabs/?utm_source=xingshu&utm_medium=listing&utm_campaign=growth-2026-12) / [windows] / [github](https://github.com/limburatorul/disk-labs)
 
 ## 卸载软件 {#uninstallers}
 
@@ -90,6 +91,7 @@
 - [Pearcleaner](https://itsalin.com/appInfo/?id=pearcleaner) / [apple] / [github](https://github.com/alienator88/Pearcleaner)
 - [Remove Windows Ai](https://github.com/zoicware/RemoveWindowsAI) - 在 Windows 11 中强制删除 Copilot、Recall 等 / [windows]
 - [Universal Android Debloater Next Generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) - 移除预装软件 / [android] / [github](https://github.com/topics/bloatware-removal)
+- [Uproot](https://protagonistlabs.app/uproot/?utm_source=xingshu&utm_medium=listing&utm_campaign=growth-2026-12) / [windows] / [github](https://github.com/limburatorul/uproot)
 
 ## 实用软件 {#utility-software}
 
