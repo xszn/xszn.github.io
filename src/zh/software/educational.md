@@ -47,6 +47,7 @@
 ### 动态几何软件 {#interactive-geometry-software}
 
 - [GeoGebra](https://www.geogebra.org/) / [github](https://github.com/geogebra/geogebra)
+- [GeoSketch](https://github.com/Allen-Lofy/GeoSketch) - 为数学讲义而生的几何画板
 - [Kig](https://apps.kde.org/kig/) / [github](https://github.com/KDE/kig)
 
 ### 计算器软件 {#software-calculators}

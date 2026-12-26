@@ -47,6 +47,7 @@
 ### Interactive geometry software
 
 - [GeoGebra](https://www.geogebra.org/) / [github](https://github.com/geogebra/geogebra)
+- [GeoSketch](https://github.com/Allen-Lofy/GeoSketch)
 - [Kig](https://apps.kde.org/kig/) / [github](https://github.com/KDE/kig)
 
 ### Software calculators

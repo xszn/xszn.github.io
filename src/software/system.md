@@ -120,7 +120,7 @@ Unfinished.
 - [Remove Windows AI](https://github.com/zoicware/RemoveWindowsAI)
 - [Winhance](https://winhance.net/) - Windows enhancement tools / [github](https://github.com/memstechtips/Winhance)
 - [optimizerDuck](https://optimizerduck.vercel.app/) - Windows optimization tool / [github](https://github.com/itsfatduck/optimizerDuck)
-- [BudsBar](https://github.com/megatocha/BudsBar) - Headphone battery and the time left on the Windows 11 taskbar
+- [BudsBar](https://github.com/megatocha/BudsBar) - Headphone battery on the Windows 11 taskbar
 
 ## Virtualization software
 

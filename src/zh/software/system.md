@@ -120,7 +120,7 @@
 - [Remove Windows AI](https://github.com/zoicware/RemoveWindowsAI)
 - [Winhance](https://winhance.net/) - Windows 增强工具 / [github](https://github.com/memstechtips/Winhance)
 - [optimizerDuck](https://optimizerduck.vercel.app/) - Windows 优化工具 / [github](https://github.com/itsfatduck/optimizerDuck)
-- [BudsBar](https://github.com/megatocha/BudsBar) - 在 Windows 11 任务栏显示耳机电量和剩余时间
+- [BudsBar](https://github.com/megatocha/BudsBar) - Windows 11 任务栏上的耳机电量图标
 
 ## 虚拟化软件 {#virtualization-software}
 
