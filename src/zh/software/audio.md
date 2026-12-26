@@ -10,12 +10,12 @@
 ### 数字音频工作站 {#digital-audio-workstation-software}
 
 - [VoiceStudio](https://voicestudio.sh/) / [github](https://github.com/debpalash/VoiceStudio)
-- [AudioSmith](https://actnow.dev/audiosmith) / [apple] / [github](https://github.com/hehehai/AudioSmith)
 - [LMMS](https://lmms.io/) / [github](https://github.com/lmms/lmms)
 - [Ardour](https://ardour.org/) / [github](https://github.com/Ardour/ardour)
 - [Giada](https://www.giadamusic.com/) / [github](https://github.com/monocasual/giada)
 - [openDAW](https://opendaw.studio/) / [web] / [github](https://github.com/andremichelle/openDAW)
 - [GridSound](https://gridsound.com/) / [web] / [github](https://github.com/gridsound/daw)
+- [AudioSmith](https://actnow.dev/audiosmith) - Mac 本地语音合成与音乐生成 / [apple] / [github](https://github.com/hehehai/AudioSmith)
 - [MAGDA](https://magda.land/) / [github](https://github.com/Conceptual-Machines/magda-core)
 - [Zrythm](https://www.zrythm.org/) / [gitlab](https://gitlab.zrythm.org/zrythm/zrythm-web)
 

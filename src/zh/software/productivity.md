@@ -246,8 +246,8 @@
 - [FluidVoice](https://altic.dev/fluid) / [apple] / [github](https://github.com/altic-dev/FluidVoice)
 - [OpenLess](https://openless.top/) / [github](https://github.com/Open-Less/openless)
 - [TypeWhisper](https://github.com/TypeWhisper/typewhisper-mac) / [apple]
-- [VoxtMini](https://actnow.dev/voxtmini) / [apple] / [github](https://github.com/hehehai/VoxtMini)
 - [Voquill](https://voquill.com/dictation) / [github](https://github.com/voquill/voquill)
+- [VoxtMini](https://actnow.dev/voxtmini) - 免费开源的 Mac 本地语音输入 / [apple] / [github](https://github.com/hehehai/VoxtMini)
 - [LazyTyper](https://lazytyper.com/) / [github](https://github.com/oldcai/LazyTyper-releases)
 - [Plainsay](https://plainsay.app/) / [apple] / [github](https://github.com/conrader/plainsay)
 
