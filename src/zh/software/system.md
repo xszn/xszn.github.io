@@ -121,6 +121,7 @@
 - [Winhance](https://winhance.net/) - Windows 增强工具 / [github](https://github.com/memstechtips/Winhance)
 - [optimizerDuck](https://optimizerduck.vercel.app/) - Windows 优化工具 / [github](https://github.com/itsfatduck/optimizerDuck)
 - [BudsBar](https://github.com/megatocha/BudsBar) - Windows 11 任务栏上的耳机电量图标
+- [Odysync](https://senseiissei.github.io/Odysync/) - 更新软件和驱动程序，并清理垃圾文件 / [github](https://github.com/SenseiIssei/Odysync)
 
 ## 虚拟化软件 {#virtualization-software}
 
