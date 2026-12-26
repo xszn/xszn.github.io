@@ -10,6 +10,7 @@
 ### Digital audio workstation software
 
 - [VoiceStudio](https://voicestudio.sh/) / [github](https://github.com/debpalash/VoiceStudio)
+- [AudioSmith](https://actnow.dev/audiosmith) / [apple] / [github](https://github.com/hehehai/AudioSmith)
 - [LMMS](https://lmms.io/) / [github](https://github.com/lmms/lmms)
 - [Ardour](https://ardour.org/) / [github](https://github.com/Ardour/ardour)
 - [Giada](https://www.giadamusic.com/) / [github](https://github.com/monocasual/giada)
