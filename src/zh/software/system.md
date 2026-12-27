@@ -112,6 +112,7 @@
 - [Veil](https://yorben.me/veil/) - 专注工具，为整个屏幕覆上冰霜，只留下正在使用的一两个应用 / [apple] / [github](https://github.com/Yvsleyen00941/Veil)
 - [Frostline](https://yorben.me/frostline/) - 让雪堆积在窗口顶部，再由一辆红色小铲雪车把雪推下去 / [github](https://github.com/Yvsleyen00941/Frostline)
 - [Riffle](https://appriffle.com/) - 窗口切换器，可预览并搜索所有桌面上的窗口 / [apple] / [github](https://github.com/dorukyksl/riffle)
+- [Selkie](https://yorben.me/selkie/) - 按住一个键，触控板边缘就变成音量和亮度滑块 / [apple] / [github](https://github.com/Yvsleyen00941/Selkie)
 
 ### Windows 实用工具 {#windows-utility}
 
