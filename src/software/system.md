@@ -112,6 +112,7 @@ Unfinished.
 - [Veil](https://yorben.me/veil/) - Freezes the whole screen except the one or two apps you are working in / [apple] / [github](https://github.com/Yvsleyen00941/Veil)
 - [Frostline](https://yorben.me/frostline/) - Snow piles up on your windows. A little red plow comes to clear it / [github](https://github.com/Yvsleyen00941/Frostline)
 - [Riffle](https://appriffle.com/) - Window switcher with live previews and search, for windows on every desktop / [apple] / [github](https://github.com/dorukyksl/riffle)
+- [Selkie](https://yorben.me/selkie/) - Hold a key and the trackpad's edges become volume and brightness sliders / [apple] / [github](https://github.com/Yvsleyen00941/Selkie)
 
 ### Windows utility
 
