@@ -204,3 +204,4 @@
 - [Kreate](https://kreate.knighthat.me/) / [android] / [github](https://github.com/knighthat/Kreate)
 - [Echo Music](https://echomusic.fun/) / [android] / [github](https://github.com/EchoMusicApp/Echo-Music)
 - [YouTube Music for Desktop](https://youtube-music.app/) / [github](https://github.com/Venipa/ytmdesktop2)
+- [Petunia](https://petunia.tuguidragos.com/) / [apple] / [github](https://github.com/TuguiDragos/Petunia)
