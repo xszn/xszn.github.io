@@ -4,6 +4,7 @@
 
 - [Audacity](https://www.audacityteam.org/) / [github](https://github.com/audacity/audacity)
 - [AudioMass](https://audiomass.co/) / [web] / [github](https://github.com/pkalogiros/audiomass)
+- [Chroma Audio Mix Doctor](https://haidood.github.io/chroma-release/tools/mix-doctor/) - Free local browser audio mix analyzer (ITU-R BS.1770 LUFS, 4x True Peak, sub-bass phase) and [Sub Fixer](https://haidood.github.io/chroma-release/tools/sub-fixer/) / [web] <Badge type="info" text="Freeware" />
 - [ocenaudiso](https://www.ocenaudio.com/) - Easy, fast and powerful audio editor <Badge type="info" text="Freeware" />
 - [Tenacity](https://tenacityaudio.org/) / [github](https://github.com/tenacityteam/tenacity)
 
