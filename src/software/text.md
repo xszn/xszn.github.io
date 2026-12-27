@@ -15,6 +15,7 @@
 - [Myne](https://pool-of-tears.github.io/#myne) / [android] / [github](https://github.com/Pool-Of-Tears/Myne)
 - [Book's Story](https://github.com/Acclorite/book-story) / [android]
 - [Rime](https://yorben.me/rime) / [apple] / [github](https://github.com/Yvsleyen00941/Rime)
+- [VoxCarrel](https://voxcarrel.com/) / [apple] / [github](https://github.com/gemglobalventures/voxcarrel) - Library manager for audiobooks, ebooks and comics on macOS
 
 ## Hex editors
 
