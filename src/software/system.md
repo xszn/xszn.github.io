@@ -14,6 +14,7 @@
   - [7-Zip ZS](https://mcmilk.de/projects/7-Zip-zstd/) - 7-Zip with support for Zstandard / [windows] / [github](https://github.com/mcmilk/7-Zip-zstd/)
   - [NanaZip](https://nanazip.org/) - The 7-Zip derivative intended for the modern Windows experience / [windows] / [github](https://github.com/M2Team/NanaZip)
 - [PeaZip](https://peazip.github.io/) - Open, extract RAR TAR ZIP files / [github](https://github.com/peazip/PeaZip/)
+- [Archive Labs](https://protagonistlabs.app/archivelabs/?utm_source=xingshu&utm_medium=listing&utm_campaign=growth-2026-12) - File archiver with an Explorer menu, built on 7-Zip / [windows] / [github](https://github.com/limburatorul/archive-labs)
 - [Keka](https://www.keka.io/) - The macOS & iOS file archiver / [apple] / [github](https://github.com/aonez/Keka)
 - [ZipXtract](https://github.com/WirelessAlien/ZipXtract) / [android]
 
@@ -24,6 +25,7 @@
 - [Seelen UI](https://seelen.io/) - Customize your Windows desktop / [windows] / [github](https://github.com/eythaann/seelen-ui)
 - [Rainmeter](https://www.rainmeter.net/) - Desktop customization tool / [windows] / [github](https://github.com/rainmeter/rainmeter)
 - [Cairo](https://cairodesktop.com/) - A customizable, intuitive desktop environment for Windows / [windows] / [github](https://github.com/cairoshell/cairoshell)
+- [Desk Labs](https://protagonistlabs.app/desklabs/?utm_source=xingshu&utm_medium=listing&utm_campaign=growth-2026-12) - 3D desktop with physics, inspired by BumpTop / [windows] / [github](https://github.com/limburatorul/desk-labs)
 - [Mohnish Island](https://mohnish-ydv.github.io/mohnish-island/) - Dynamic Island for Android / [android] / [github](https://github.com/mohnish-ydv/mohnish-island)
 
 ## Input methods

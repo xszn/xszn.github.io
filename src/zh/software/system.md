@@ -14,6 +14,7 @@
   - [7-Zip ZS](https://mcmilk.de/projects/7-Zip-zstd/) / [windows] / [github](https://github.com/mcmilk/7-Zip-zstd/)
   - [NanaZip](https://nanazip.org/) / [windows] / [github](https://github.com/M2Team/NanaZip)
 - [PeaZip](https://peazip.github.io/) / [github](https://github.com/peazip/PeaZip/)
+- [Archive Labs](https://protagonistlabs.app/archivelabs/?utm_source=xingshu&utm_medium=listing&utm_campaign=growth-2026-12) / [windows] / [github](https://github.com/limburatorul/archive-labs)
 - [Keka](https://www.keka.io/) - macOS 和 iOS 压缩文件管理器 / [apple] / [github](https://github.com/aonez/Keka)
 - [ZipXtract](https://github.com/WirelessAlien/ZipXtract) / [android]
 
@@ -24,6 +25,7 @@
 - [Seelen UI](https://seelen.io//zh-CN) - 自定义您的 Windows 桌面 / [windows] / [github](https://github.com/eythaann/seelen-ui)
 - [Rainmeter](https://www.rainmeter.net/) / [windows] / [github](https://github.com/rainmeter/rainmeter)
 - [Cairo](https://cairodesktop.com/) / [windows] / [github](https://github.com/cairoshell/cairoshell)
+- [Desk Labs](https://protagonistlabs.app/desklabs/?utm_source=xingshu&utm_medium=listing&utm_campaign=growth-2026-12) / [windows] / [github](https://github.com/limburatorul/desk-labs)
 - [Mohnish Island](https://mohnish-ydv.github.io/mohnish-island/) - Android 版“灵动岛” / [android] / [github](https://github.com/mohnish-ydv/mohnish-island)
 
 ## 输入法 {#input-methods}
