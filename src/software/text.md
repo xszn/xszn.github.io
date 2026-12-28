@@ -16,6 +16,7 @@
 - [Book's Story](https://github.com/Acclorite/book-story) / [android]
 - [Rime](https://yorben.me/rime) / [apple] / [github](https://github.com/Yvsleyen00941/Rime)
 - [VoxCarrel](https://voxcarrel.com/) / [apple] / [github](https://github.com/gemglobalventures/voxcarrel) - Library manager for audiobooks, ebooks and comics on macOS
+- [Gleeman](https://gleemanapp.com/) / [apple] / [github](https://github.com/gvdb-dev/gleeman) - iPhone audiobook player that keeps the sentence you just heard as a highlight
 
 ## Hex editors
 
