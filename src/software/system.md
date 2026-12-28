@@ -14,9 +14,9 @@
   - [7-Zip ZS](https://mcmilk.de/projects/7-Zip-zstd/) - 7-Zip with support for Zstandard / [windows] / [github](https://github.com/mcmilk/7-Zip-zstd/)
   - [NanaZip](https://nanazip.org/) - The 7-Zip derivative intended for the modern Windows experience / [windows] / [github](https://github.com/M2Team/NanaZip)
 - [PeaZip](https://peazip.github.io/) - Open, extract RAR TAR ZIP files / [github](https://github.com/peazip/PeaZip/)
-- [Archive Labs](https://protagonistlabs.app/archivelabs/?utm_source=xingshu&utm_medium=listing&utm_campaign=growth-2026-12) - File archiver with an Explorer menu, built on 7-Zip / [windows] / [github](https://github.com/limburatorul/archive-labs)
 - [Keka](https://www.keka.io/) - The macOS & iOS file archiver / [apple] / [github](https://github.com/aonez/Keka)
 - [ZipXtract](https://github.com/WirelessAlien/ZipXtract) / [android]
+- [Archive Labs](https://protagonistlabs.app/archivelabs/) - Built on 7-Zip / [windows] / [github](https://github.com/limburatorul/archive-labs)
 
 ### [File transfer software](network#file-transfer-software)
 
@@ -25,8 +25,8 @@
 - [Seelen UI](https://seelen.io/) - Customize your Windows desktop / [windows] / [github](https://github.com/eythaann/seelen-ui)
 - [Rainmeter](https://www.rainmeter.net/) - Desktop customization tool / [windows] / [github](https://github.com/rainmeter/rainmeter)
 - [Cairo](https://cairodesktop.com/) - A customizable, intuitive desktop environment for Windows / [windows] / [github](https://github.com/cairoshell/cairoshell)
-- [Desk Labs](https://protagonistlabs.app/desklabs/?utm_source=xingshu&utm_medium=listing&utm_campaign=growth-2026-12) - 3D desktop with physics, inspired by BumpTop / [windows] / [github](https://github.com/limburatorul/desk-labs)
 - [Mohnish Island](https://mohnish-ydv.github.io/mohnish-island/) - Dynamic Island for Android / [android] / [github](https://github.com/mohnish-ydv/mohnish-island)
+- [Desk Labs](https://protagonistlabs.app/desklabs/) - The desktop as a 3D room / [windows] / [github](https://github.com/limburatorul/desk-labs)
 
 ## Input methods
 
@@ -99,7 +99,7 @@
 
 ### Linux utility
 
-- [WinHarbor](https://winharbor.hikariserver.com/) - Open Linux files with Windows apps using Wine / [github](https://github.com/AtsukiMC/WinHarbor)
+- [WinHarbor](https://winharbor.hikariserver.com/) - Run Windows apps and games on Linux with Wine / [github](https://github.com/AtsukiMC/WinHarbor)
 
 ### Mac utility
 
@@ -108,13 +108,13 @@
 - [AltTab](https://alt-tab.app/) - Task switcher / [github](https://github.com/lwouis/alt-tab-macos)
 - [Mac Mouse Fix](https://macmousefix.com/) / [github](https://github.com/noah-nuebling/mac-mouse-fix)
 - [Chief](https://github.com/hupao-creator/Chief) - Chief brings your AI agents together and gets them cooking
-- [LayoutKeeper](https://github.com/tumingke0/LayoutKeeper) - External display window layout restorer & brightness sync
-- [Cockpit](https://yorben.me/cockpit) - Native macOS menu bar productivity HUD / [github](https://github.com/Yvsleyen00941/Cockpit)
-- [Tape](https://yorben.me/tape) - Stock ticker for macOS beside the Dock / [apple] / [github](https://github.com/Yvsleyen00941/Tape)
-- [Veil](https://yorben.me/veil/) - Freezes the whole screen except the one or two apps you are working in / [apple] / [github](https://github.com/Yvsleyen00941/Veil)
 - [Frostline](https://yorben.me/frostline/) - Snow piles up on your windows. A little red plow comes to clear it / [github](https://github.com/Yvsleyen00941/Frostline)
-- [Riffle](https://appriffle.com/) - Window switcher with live previews and search, for windows on every desktop / [apple] / [github](https://github.com/dorukyksl/riffle)
-- [Selkie](https://yorben.me/selkie/) - Hold a key and the trackpad's edges become volume and brightness sliders / [apple] / [github](https://github.com/Yvsleyen00941/Selkie)
+- [LayoutKeeper](https://github.com/tumingke0/LayoutKeeper) - External display window layout restorer & brightness sync
+- [Riffle](https://appriffle.com/) - A window switcher for macOS / [github](https://github.com/dorukyksl/riffle)
+- [Cockpit](https://yorben.me/cockpit) - Native macOS menu bar productivity HUD / [github](https://github.com/Yvsleyen00941/Cockpit)
+- [Veil](https://yorben.me/veil/) - Freezes the whole screen except the one or two apps you are working in / [github](https://github.com/Yvsleyen00941/Veil)
+- [Tape](https://yorben.me/tape) - Stock ticker for macOS beside the Dock / [github](https://github.com/Yvsleyen00941/Tape)
+- [Selkie](https://yorben.me/selkie/) - Free Mac app that turns the edges of your trackpad into sliders / [github](https://github.com/Yvsleyen00941/Selkie)
 
 ### Windows utility
 

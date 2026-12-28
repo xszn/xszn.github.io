@@ -52,7 +52,7 @@
 - [AFFiNE](https://affine.pro/) - Notion 和 Miro 替代品 / [github](https://github.com/toeverything/AFFiNE)
 - [Zettlr](https://www.zettlr.com/) / [github](https://github.com/Zettlr/Zettlr)
 - [massCode](https://masscode.io/) / [github](https://github.com/massCodeIO/massCode)
-- [Alook](https://alook.ai/) - 面向团队与本地编程智能体的共享聊天工作区 / [github](https://github.com/alookai/alook)
+- [Alook](https://alook.ai/) - 面向团队与好友的多智能体协作 / [github](https://github.com/alookai/alook)
 
 ## 桌面搜索工具 {#desktop-search-tools}
 

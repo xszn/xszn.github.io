@@ -14,9 +14,9 @@
   - [7-Zip ZS](https://mcmilk.de/projects/7-Zip-zstd/) / [windows] / [github](https://github.com/mcmilk/7-Zip-zstd/)
   - [NanaZip](https://nanazip.org/) / [windows] / [github](https://github.com/M2Team/NanaZip)
 - [PeaZip](https://peazip.github.io/) / [github](https://github.com/peazip/PeaZip/)
-- [Archive Labs](https://protagonistlabs.app/archivelabs/?utm_source=xingshu&utm_medium=listing&utm_campaign=growth-2026-12) / [windows] / [github](https://github.com/limburatorul/archive-labs)
 - [Keka](https://www.keka.io/) - macOS 和 iOS 压缩文件管理器 / [apple] / [github](https://github.com/aonez/Keka)
 - [ZipXtract](https://github.com/WirelessAlien/ZipXtract) / [android]
+- [Archive Labs](https://protagonistlabs.app/archivelabs/) - 基于 7-Zip / [windows] / [github](https://github.com/limburatorul/archive-labs)
 
 ### [文件传输软件](network#file-transfer-software) {#file-transfer-software}
 
@@ -25,8 +25,8 @@
 - [Seelen UI](https://seelen.io//zh-CN) - 自定义您的 Windows 桌面 / [windows] / [github](https://github.com/eythaann/seelen-ui)
 - [Rainmeter](https://www.rainmeter.net/) / [windows] / [github](https://github.com/rainmeter/rainmeter)
 - [Cairo](https://cairodesktop.com/) / [windows] / [github](https://github.com/cairoshell/cairoshell)
-- [Desk Labs](https://protagonistlabs.app/desklabs/?utm_source=xingshu&utm_medium=listing&utm_campaign=growth-2026-12) / [windows] / [github](https://github.com/limburatorul/desk-labs)
 - [Mohnish Island](https://mohnish-ydv.github.io/mohnish-island/) - Android 版“灵动岛” / [android] / [github](https://github.com/mohnish-ydv/mohnish-island)
+- [Desk Labs](https://protagonistlabs.app/desklabs/) - 将桌面视为一个 3D 房间 / [windows] / [github](https://github.com/limburatorul/desk-labs)
 
 ## 输入法 {#input-methods}
 
@@ -99,7 +99,7 @@
 
 ### Linux 实用工具 {#linux-utility}
 
-- [WinHarbor](https://winharbor.hikariserver.com/) - 通过 Wine 使用 Windows 应用打开 Linux 上的文件 / [github](https://github.com/AtsukiMC/WinHarbor)
+- [WinHarbor](https://winharbor.hikariserver.com/) - 使用 Wine 在 Linux 上运行 Windows 应用程序和游戏 / [github](https://github.com/AtsukiMC/WinHarbor)
 
 ### Mac 实用工具 {#mac-utility}
 
@@ -108,13 +108,13 @@
 - [AltTab](https://alt-tab.app/) - 任务切换器 / [github](https://github.com/lwouis/alt-tab-macos)
 - [Mac Mouse Fix](https://macmousefix.com/) / [github](https://github.com/noah-nuebling/mac-mouse-fix)
 - [Chief](https://github.com/hupao-creator/Chief) - 把你的 AI Agent 聚到一起
-- [LayoutKeeper](https://github.com/tumingke0/LayoutKeeper) - 外接显示器窗口布局恢复与亮度跟随工具
-- [Cockpit](https://yorben.me/cockpit) - 原生 macOS 菜单栏效率工具台 / [github](https://github.com/Yvsleyen00941/Cockpit)
-- [Tape](https://yorben.me/tape) - 原生 macOS 股票行情小组件 / [apple] / [github](https://github.com/Yvsleyen00941/Tape)
-- [Veil](https://yorben.me/veil/) - 专注工具，为整个屏幕覆上冰霜，只留下正在使用的一两个应用 / [apple] / [github](https://github.com/Yvsleyen00941/Veil)
 - [Frostline](https://yorben.me/frostline/) - 让雪堆积在窗口顶部，再由一辆红色小铲雪车把雪推下去 / [github](https://github.com/Yvsleyen00941/Frostline)
-- [Riffle](https://appriffle.com/) - 窗口切换器，可预览并搜索所有桌面上的窗口 / [apple] / [github](https://github.com/dorukyksl/riffle)
-- [Selkie](https://yorben.me/selkie/) - 按住一个键，触控板边缘就变成音量和亮度滑块 / [apple] / [github](https://github.com/Yvsleyen00941/Selkie)
+- [LayoutKeeper](https://github.com/tumingke0/LayoutKeeper) - 外接显示器窗口布局恢复与亮度跟随工具
+- [Riffle](https://appriffle.com/) - 一款适用于 macOS 的窗口切换工具 / / [github](https://github.com/dorukyksl/riffle)
+- [Cockpit](https://yorben.me/cockpit) - 原生 macOS 菜单栏效率工具台 / [github](https://github.com/Yvsleyen00941/Cockpit)
+- [Veil](https://yorben.me/veil/) - 专注工具，为整个屏幕覆上冰霜，只留下正在使用的一两个应用 / [github](https://github.com/Yvsleyen00941/Veil)
+- [Tape](https://yorben.me/tape) - 原生 macOS 股票行情小组件 / [github](https://github.com/Yvsleyen00941/Tape)
+- [Selkie](https://yorben.me/selkie/) - 一款免费的 Mac 应用，可将触控板边缘变成滑块 / [github](https://github.com/Yvsleyen00941/Selkie)
 
 ### Windows 实用工具 {#windows-utility}
 

@@ -15,8 +15,8 @@
 - [Myne](https://pool-of-tears.github.io/#myne) / [android] / [github](https://github.com/Pool-Of-Tears/Myne)
 - [Book's Story](https://github.com/Acclorite/book-story) / [android]
 - [Rime](https://yorben.me/rime) / [apple] / [github](https://github.com/Yvsleyen00941/Rime)
-- [VoxCarrel](https://voxcarrel.com/) / [apple] / [github](https://github.com/gemglobalventures/voxcarrel) - 管理有声书、电子书和漫画的 macOS 资料库
-- [Gleeman](https://gleemanapp.com/) / [apple] / [github](https://github.com/gvdb-dev/gleeman) - iPhone 有声书播放器，可将刚听到的句子保存为标注
+- [VoxCarrel](https://voxcarrel.com/) - 一款用于管理个人有声读物库的原生 Mac 应用 / [apple] / [github](https://github.com/gemglobalventures/voxcarrel)
+- [Gleeman](https://gleemanapp.com/) - 一款适用于 iPhone 的有声书播放器，可播放您自有的文件 / [apple] / [github](https://github.com/gvdb-dev/gleeman)
 
 ## 十六进制编辑器 {#hex-editors}
 

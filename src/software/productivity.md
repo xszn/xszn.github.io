@@ -52,7 +52,7 @@
 - [AFFiNE](https://affine.pro/) - Notion & Miro alternatives / [github](https://github.com/toeverything/AFFiNE)
 - [Zettlr](https://www.zettlr.com/) / [github](https://github.com/Zettlr/Zettlr)
 - [massCode](https://masscode.io/) / [github](https://github.com/massCodeIO/massCode)
-- [Alook](https://alook.ai/) - Shared chat workspace for teams and local coding agents / [github](https://github.com/alookai/alook)
+- [Alook](https://alook.ai/) - Multi-Agent Collaboration for Team and Friends / [github](https://github.com/alookai/alook)
 
 ## Desktop search tools
 
