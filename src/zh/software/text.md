@@ -16,6 +16,7 @@
 - [Book's Story](https://github.com/Acclorite/book-story) / [android]
 - [Rime](https://yorben.me/rime) / [apple] / [github](https://github.com/Yvsleyen00941/Rime)
 - [VoxCarrel](https://voxcarrel.com/) / [apple] / [github](https://github.com/gemglobalventures/voxcarrel) - 管理有声书、电子书和漫画的 macOS 资料库
+- [Gleeman](https://gleemanapp.com/) / [apple] / [github](https://github.com/gvdb-dev/gleeman) - iPhone 有声书播放器，可将刚听到的句子保存为标注
 
 ## 十六进制编辑器 {#hex-editors}
 
