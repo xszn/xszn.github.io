@@ -97,7 +97,7 @@
 
 ### Linux 实用工具 {#linux-utility}
 
-未完成。
+- [WinHarbor](https://winharbor.hikariserver.com/) - 通过 Wine 使用 Windows 应用打开 Linux 上的文件 / [github](https://github.com/AtsukiMC/WinHarbor)
 
 ### Mac 实用工具 {#mac-utility}
 
