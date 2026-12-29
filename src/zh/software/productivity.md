@@ -63,13 +63,6 @@
 - [OmniSearch](https://www.eyuel.com.et/omni-search) / [windows] / [github](https://github.com/Eul45/omni-search)
 - [TDS](https://github.com/LdotJdot/TDS) - 便捷的 Windows 文件查找工具 / [windows]
 
-### 桌面应用程序启动器 {#desktop-application-launchers}
-
-- [Flow Launcher](https://www.flowlauncher.com/) / [windows] / [github](https://github.com/Flow-Launcher/Flow.Launcher)
-- [GeekDesk](https://github.com/BookerLiu/GeekDesk) - 小巧、美观的桌面快速启动管理工具 / [windows]
-- [Desk Tidy](https://github.com/sqmw/desk_tidy) - Windows 桌面整理神器 / [windows]
-- [Lume](https://protagonistlabs.app/lume/) - 适用于 Windows 11 的 App 启动器。 / [windows] / [github](https://github.com/limburatorul/lume)
-
 ### 全文搜索软件 {#full-text-search-software}
 
 - [Recoll](https://www.recoll.org/) / [gitlab](https://framagit.org/medoc92/recoll)

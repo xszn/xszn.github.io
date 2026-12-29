@@ -1,5 +1,18 @@
 # System software
 
+## Application launchers
+
+### Desktop application launchers
+
+- [Flow Launcher](https://www.flowlauncher.com/) - Quick File Search & App Launcher for Windows / [windows] / [github](https://github.com/Flow-Launcher/Flow.Launcher)
+- [GeekDesk](https://github.com/BookerLiu/GeekDesk) - Small, beautiful desktop quickstart management tool / [windows]
+- [Desk Tidy](https://github.com/sqmw/desk_tidy) - Windows desktop organizer / [windows]
+- [Lume](https://protagonistlabs.app/lume/) - App Launcher for Windows 11 / [windows] / [github](https://github.com/limburatorul/lume)
+
+### Mobile application launchers
+
+- [DastLauncher](https://dastlauncher.app/) - Android launcher for one-thumb use / [android] / [github](https://github.com/danielsebesta/DastLauncher)
+
 ## Bootable USB
 
 - [Ventoy](https://www.ventoy.net/) - A new bootable USB solution / [github](https://github.com/ventoy/Ventoy)

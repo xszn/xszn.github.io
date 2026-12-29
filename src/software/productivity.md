@@ -63,13 +63,6 @@
 - [OmniSearch](https://www.eyuel.com.et/omni-search) - High-performance Windows file search / [windows] / [github](https://github.com/Eul45/omni-search)
 - [TDS](https://github.com/LdotJdot/TDS) - The Ultimate Windows File Finder / [windows]
 
-### Desktop application launchers
-
-- [Flow Launcher](https://www.flowlauncher.com/) - Quick File Search & App Launcher for Windows / [windows] / [github](https://github.com/Flow-Launcher/Flow.Launcher)
-- [GeekDesk](https://github.com/BookerLiu/GeekDesk) - Small, beautiful desktop quickstart management tool / [windows]
-- [Desk Tidy](https://github.com/sqmw/desk_tidy) - Windows desktop organizer / [windows]
-- [Lume](https://protagonistlabs.app/lume/) - App Launcher for Windows 11 / [windows] / [github](https://github.com/limburatorul/lume)
-
 ### Full-text search software
 
 - [Recoll](https://www.recoll.org/) - Full-text search for your desktop / [gitlab](https://framagit.org/medoc92/recoll)

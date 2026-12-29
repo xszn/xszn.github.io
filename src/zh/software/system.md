@@ -1,5 +1,18 @@
 # 系统软件 {#system-software}
 
+## 应用程序启动器 {#application-launchers}
+
+### 桌面应用程序启动器 {#desktop-application-launchers}
+
+- [Flow Launcher](https://www.flowlauncher.com/) / [windows] / [github](https://github.com/Flow-Launcher/Flow.Launcher)
+- [GeekDesk](https://github.com/BookerLiu/GeekDesk) - 小巧、美观的桌面快速启动管理工具 / [windows]
+- [Desk Tidy](https://github.com/sqmw/desk_tidy) - Windows 桌面整理神器 / [windows]
+- [Lume](https://protagonistlabs.app/lume/) - 适用于 Windows 11 的 App 启动器 / [windows] / [github](https://github.com/limburatorul/lume)
+
+### 移动应用程序启动器 {#mobile-application-launchers}
+
+- [DastLauncher](https://dastlauncher.app/) - 专为单拇指操作设计的 Android 启动器 / [android] / [github](https://github.com/danielsebesta/DastLauncher)
+
 ## 启动盘制作工具 {#bootable-usb}
 
 - [Ventoy](https://www.ventoy.net/cn/) - 新一代多系统启动U盘解决方案 / [github](https://github.com/ventoy/Ventoy)
