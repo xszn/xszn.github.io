@@ -139,6 +139,7 @@
 - [optimizerDuck](https://optimizerduck.vercel.app/) - Windows optimization tool / [github](https://github.com/itsfatduck/optimizerDuck)
 - [Odysync](https://senseiissei.github.io/Odysync/) - Updates programs and drivers, and clears junk files / [github](https://github.com/SenseiIssei/Odysync)
 - [BudsBar](https://github.com/megatocha/BudsBar) - Headphone battery on the Windows 11 taskbar
+- [OpenPCManager](https://openpcmanager.com/en/) - Offline-first Windows 10/11 PC manager for safe cleanup, disk analysis, Defender hardening, and hardware health / [windows] / [github](https://github.com/web-casa/openPCManager)
 
 ## Virtualization software
 
