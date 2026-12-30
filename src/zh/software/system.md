@@ -137,9 +137,9 @@
 - [Remove Windows AI](https://github.com/zoicware/RemoveWindowsAI)
 - [Winhance](https://winhance.net/) - Windows 增强工具 / [github](https://github.com/memstechtips/Winhance)
 - [optimizerDuck](https://optimizerduck.vercel.app/) - Windows 优化工具 / [github](https://github.com/itsfatduck/optimizerDuck)
+- [OpenPCManager](https://openpcmanager.com/) - 开源 Windows 电脑管家 / [windows] / [github](https://github.com/web-casa/openPCManager)
 - [Odysync](https://senseiissei.github.io/Odysync/) - 更新软件和驱动程序，并清理垃圾文件 / [github](https://github.com/SenseiIssei/Odysync)
 - [BudsBar](https://github.com/megatocha/BudsBar) - Windows 11 任务栏上的耳机电量图标
-- [OpenPCManager](https://openpcmanager.com/) - 默认离线的 Windows 10/11 开源电脑管家，支持透明清理、空间分析、Defender 加固与恢复中心 / [windows] / [github](https://github.com/web-casa/openPCManager)
 
 ## 虚拟化软件 {#virtualization-software}
 
