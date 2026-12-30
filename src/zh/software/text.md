@@ -62,6 +62,7 @@
 - [TidGi](https://github.com/tiddly-gittly/TidGi-Desktop)
 - [Beaver Notes](https://beavernotes.com/) / [github](https://github.com/Beaver-Notes/Beaver-Notes)
 - [Moe Memos](https://memos.moe/) / [github](https://github.com/mudkipme/MoeMemosAndroid)
+- [Nuttle](https://nuttle.dev/zh/) - 把看过的帖子、群聊和视频存进本地资料库，自己和 AI 都能检索 / [github](https://github.com/shiyue1250/nuttle)
 
 ### Markdown 笔记软件 {#markdown-note-taking-software}
 

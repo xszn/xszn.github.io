@@ -62,6 +62,7 @@
 - [TidGi](https://github.com/tiddly-gittly/TidGi-Desktop)
 - [Beaver Notes](https://beavernotes.com/) / [github](https://github.com/Beaver-Notes/Beaver-Notes)
 - [Moe Memos](https://memos.moe/) / [github](https://github.com/mudkipme/MoeMemosAndroid)
+- [Nuttle](https://nuttle.dev/en/) - Local library of the posts, chats and videos you read, searchable by you and your AI / [github](https://github.com/shiyue1250/nuttle)
 
 ### Markdown note-taking software
 
