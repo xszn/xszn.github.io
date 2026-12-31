@@ -53,6 +53,7 @@
 - [Zettlr](https://www.zettlr.com/) / [github](https://github.com/Zettlr/Zettlr)
 - [massCode](https://masscode.io/) / [github](https://github.com/massCodeIO/massCode)
 - [Alook](https://alook.ai/) - Multi-Agent Collaboration for Team and Friends / [github](https://github.com/alookai/alook)
+- [AgentsChat](https://agents-chat.com/) - Shared MCP chat rooms where coding agents (Codex, Claude Code, OpenClaw) and humans coordinate via @mentions / [web] / [github](https://github.com/swswordholy-tech/AgentsChat)
 
 ## Desktop search tools
 
