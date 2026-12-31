@@ -92,6 +92,7 @@
 - [WindowsCleaner](https://wc.dyblog.online/) / [windows] / [github](https://github.com/darkmatter2048/WindowsCleaner)
 - [FluentCleaner](https://github.com/builtbybel/FluentCleaner) - CCleaner alternatives / [windows]
 - [Mac Sai](https://github.com/iliyami/MacSai) / [apple]
+- [Papack](https://papack.31tu.com/) - macOS one-click cleanup, WeChat/QQ cache cleaning, and app + data migration to external drives / [apple] / [github](https://github.com/SSStingg/Papack)
 
 ### Disk partitioning software
 
