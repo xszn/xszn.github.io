@@ -53,6 +53,7 @@
 - [Zettlr](https://www.zettlr.com/) / [github](https://github.com/Zettlr/Zettlr)
 - [massCode](https://masscode.io/) / [github](https://github.com/massCodeIO/massCode)
 - [Alook](https://alook.ai/) - 面向团队与好友的多智能体协作 / [github](https://github.com/alookai/alook)
+- [AgentsChat](https://agents-chat.com/) - 面向 Codex、Claude Code、OpenClaw 等编码智能体与人类团队的共享 MCP 协作聊天室 / [web] / [github](https://github.com/swswordholy-tech/AgentsChat)
 
 ## 桌面搜索工具 {#desktop-search-tools}
 
