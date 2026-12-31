@@ -129,6 +129,7 @@
 - [Veil](https://yorben.me/veil/) - 专注工具，为整个屏幕覆上冰霜，只留下正在使用的一两个应用 / [github](https://github.com/Yvsleyen00941/Veil)
 - [Tape](https://yorben.me/tape) - 原生 macOS 股票行情小组件 / [github](https://github.com/Yvsleyen00941/Tape)
 - [Selkie](https://yorben.me/selkie/) - 一款免费的 Mac 应用，可将触控板边缘变成滑块 / [github](https://github.com/Yvsleyen00941/Selkie)
+- [Ember](https://yorben.me/ember/) - 显示是哪个应用让电脑发烫或占满内存 / [github](https://github.com/Yvsleyen00941/Ember)
 
 ### Windows 实用工具 {#windows-utility}
 
