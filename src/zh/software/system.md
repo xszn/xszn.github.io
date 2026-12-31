@@ -92,6 +92,7 @@
 - [WindowsCleaner](https://wc.dyblog.online/) / [windows] / [github](https://github.com/darkmatter2048/WindowsCleaner)
 - [FluentCleaner](https://github.com/builtbybel/FluentCleaner) - CCleaner alternatives / [windows]
 - [Mac Sai](https://github.com/iliyami/MacSai) / [apple]
+- [Papack](https://papack.31tu.com/) - macOS 一键清理、微信/QQ 专清、应用与数据迁移到外置盘 / [apple] / [github](https://github.com/SSStingg/Papack)
 
 ### 磁盘分区软件 {#disk-partitioning-software}
 
