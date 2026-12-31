@@ -131,7 +131,7 @@
 - [Pandoc](https://pandoc.org/) / [github](https://github.com/jgm/pandoc)
 - [VERT](https://vert.sh/) / [web] / [github](https://github.com/VERT-sh/vert)
 - [Convert to it!](https://p2r3.github.io/convert/) / [web] / [github](https://github.com/p2r3/convert)
-- [ChatGPT & Claude JSON to Markdown](https://lukaslabs.top/tools/chatgpt-json-to-markdown) - Offline browser converter for ChatGPT .zip/conversations.json and Claude exports to Markdown with Obsidian YAML frontmatter / [web] / [github](https://github.com/oneguo-boop/chatgpt-claude-json-to-markdown)
+- [ChatGPT & Claude JSON to Markdown](https://lukaslabs.top/tools/chatgpt-json-to-markdown) - ChatGPT & Claude conversations.json to Markdown / [web] / [github](https://github.com/oneguo-boop/chatgpt-claude-json-to-markdown)
 
 ### Audio converters
 

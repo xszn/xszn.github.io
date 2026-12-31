@@ -131,7 +131,7 @@
 - [Pandoc](https://pandoc.org/) / [github](https://github.com/jgm/pandoc)
 - [VERT](https://vert.sh/) / [web] / [github](https://github.com/VERT-sh/vert)
 - [Convert to it!](https://p2r3.github.io/convert/) / [web] / [github](https://github.com/p2r3/convert)
-- [ChatGPT & Claude JSON to Markdown](https://lukaslabs.top/tools/chatgpt-json-to-markdown) - 离线浏览器工具，将 ChatGPT .zip/conversations.json 和 Claude 导出转换为带 Obsidian YAML 属性的 Markdown / [web] / [github](https://github.com/oneguo-boop/chatgpt-claude-json-to-markdown)
+- [ChatGPT & Claude JSON to Markdown](https://lukaslabs.top/tools/chatgpt-json-to-markdown) - 将 ChatGPT 和 Claude 的 conversations.json 文件转换为 Markdown 格式 / [web] / [github](https://github.com/oneguo-boop/chatgpt-claude-json-to-markdown)
 
 ### 音频转换器 {#audio-converters}
 

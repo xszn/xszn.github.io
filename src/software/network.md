@@ -125,6 +125,16 @@
 - [Ladybird](https://ladybird.org/) / [github](https://github.com/LadybirdBrowser/ladybird)
 - [Nyxt](https://nyxt-browser.com/) / [linux] / [github](https://github.com/atlas-engineer/nyxt)
 
+### Antidetect Browsers
+
+- [Donut Browser](https://donutbrowser.com/) / [github](https://github.com/donutbrowser/donutbrowser)
+- [Virtual Browser](https://virtualbrowser.cc/) / [github](https://github.com/Virtual-Browser/VirtualBrowser)
+- [Moltskin](https://moltskin.org/) / [github](https://github.com/yushui2022/Moltskin-Browser)
+- [Ant Browser](https://github.com/black-ant/Ant-Browser)
+- [ShardBrowser](https://shardbrowser.com/) / [github](https://github.com/ProxyShard/ShardBrowser)
+- [Simprint](https://simprint.app/) / [github](https://github.com/Simprint/simprint)
+- [AliasMode](https://aliasmode.com/) / [github](https://github.com/aliasmode/aliasmode)
+
 ### Chromium
 
 - [Brave](https://brave.com/) / [github](https://github.com/brave/brave-browser)
