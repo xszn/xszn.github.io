@@ -129,6 +129,7 @@
 - [Veil](https://yorben.me/veil/) - Freezes the whole screen except the one or two apps you are working in / [github](https://github.com/Yvsleyen00941/Veil)
 - [Tape](https://yorben.me/tape) - Stock ticker for macOS beside the Dock / [github](https://github.com/Yvsleyen00941/Tape)
 - [Selkie](https://yorben.me/selkie/) - Free Mac app that turns the edges of your trackpad into sliders / [github](https://github.com/Yvsleyen00941/Selkie)
+- [Ember](https://yorben.me/ember/) - Shows which app is making your computer hot or filling its memory / [github](https://github.com/Yvsleyen00941/Ember)
 
 ### Windows utility
 
