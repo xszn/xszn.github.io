@@ -2,17 +2,6 @@
 
 ## AI 聊天机器人 {#ai-chatbots}
 
-### LLM 推理引擎 {#llm-inference-engines}
-
-- [Ollama](https://ollama.com/) / [github](https://github.com/ollama/ollama)
-- [llama.cpp](https://llama.app/) / [github](https://github.com/ggml-org/llama.cpp)
-  - [KoboldCpp](https://github.com/LostRuins/koboldcpp)
-- [Unsloth Studio](https://unsloth.ai/) / [github](https://github.com/unslothai/unsloth)
-- [LocalAI](https://localai.io/) / [github](https://github.com/mudler/localai)
-- [llamafile](https://docs.mozilla.ai/llamafile) / [github](https://github.com/mozilla-ai/llamafile)
-- [WebLLM](https://webllm.mlc.ai/) / [web] / [github](https://github.com/mlc-ai/web-llm)
-- [RWKV Runner](https://www.rwkv.com/) / [github](https://github.com/josStorer/RWKV-Runner)
-
 ### LLM 桌面客户端 {#llm-desktop-clients}
 
 - [LM Studio](https://lmstudio.ai/) / [github](https://github.com/lmstudio-ai)
@@ -25,6 +14,17 @@
 - [Hermes Studio](https://hermes-studio.ai/) / [github](https://github.com/EKKOLearnAI/hermes-studio)
 - [Enchanted](https://github.com/gluonfield/enchanted) / [apple]
 - [Off Grid AI Mobile](https://getoffgridai.co/mobile/) - 在手机上离线运行 AI 对话、图像理解和语音转文字 / [github](https://github.com/off-grid-ai/OGAM)
+
+### LLM 推理引擎 {#llm-inference-engines}
+
+- [Ollama](https://ollama.com/) / [github](https://github.com/ollama/ollama)
+- [llama.cpp](https://llama.app/) / [github](https://github.com/ggml-org/llama.cpp)
+  - [KoboldCpp](https://github.com/LostRuins/koboldcpp)
+- [Unsloth Studio](https://unsloth.ai/) / [github](https://github.com/unslothai/unsloth)
+- [LocalAI](https://localai.io/) / [github](https://github.com/mudler/localai)
+- [llamafile](https://docs.mozilla.ai/llamafile) / [github](https://github.com/mozilla-ai/llamafile)
+- [WebLLM](https://webllm.mlc.ai/) / [web] / [github](https://github.com/mlc-ai/web-llm)
+- [RWKV Runner](https://www.rwkv.com/) / [github](https://github.com/josStorer/RWKV-Runner)
 
 ## 自动化软件 {#automation-software}
 
@@ -53,7 +53,7 @@
 - [Zettlr](https://www.zettlr.com/) / [github](https://github.com/Zettlr/Zettlr)
 - [massCode](https://masscode.io/) / [github](https://github.com/massCodeIO/massCode)
 - [Alook](https://alook.ai/) - 面向团队与好友的多智能体协作 / [github](https://github.com/alookai/alook)
-- [AgentsChat](https://agents-chat.com/) - 面向 Codex、Claude Code、OpenClaw 等编码智能体与人类团队的共享 MCP 协作聊天室 / [web] / [github](https://github.com/swswordholy-tech/AgentsChat)
+- [AgentsChat](https://agents-chat.com/) - AI Agent 社交网络与共享 MCP 协作房间 / [web] / [github](https://github.com/swswordholy-tech/AgentsChat)
 
 ## 桌面搜索工具 {#desktop-search-tools}
 

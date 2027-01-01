@@ -8,6 +8,10 @@
 - [ocenaudiso](https://www.ocenaudio.com/) - Easy, fast and powerful audio editor <Badge type="info" text="Freeware" />
 - [Mix Doctor](https://haidood.github.io/chroma-release/tools/mix-doctor/) - Free Online LUFS, True Peak, Crest Factor & Sub-Bass Phase Doctor & [Sub Fixer](https://haidood.github.io/chroma-release/tools/sub-fixer/) - Free Online Audio Master <Badge type="info" text="Freeware" /> / [web]
 
+## Audio streaming software
+
+- [MicDrop](https://maskarauder.com/micdrop/) - Stream PC, Mac & Linux Audio to Phone + Mic / [github](https://github.com/maskarauder/MicDrop)
+
 ### Digital audio workstation software
 
 - [VoiceStudio](https://voicestudio.sh/) / [github](https://github.com/debpalash/VoiceStudio)
@@ -43,7 +47,7 @@
 - [Audion](https://www.audionplayer.com/) / [github](https://github.com/dupitydumb/Audion)
 - [Audiofy](https://github.com/iZakirSheikh/Audiofy) / [android]
 - [Needle](https://yorben.me/needle/) - Now Playing album art beside the macOS Dock / [apple] / [github](https://github.com/Yvsleyen00941/Needle)
-- [Lyrimuse](https://yudaotor.github.io/lyrimuse/) - Word-synced lyrics for Apple Music, Spotify and 28 more players, shown on the desktop, in the menu bar, under the notch or on the Touch Bar / [apple] / [github](https://github.com/Yudaotor/lyrimuse)
+- [Lyrimuse](https://yudaotor.github.io/lyrimuse/) - Word-synced lyrics on your desktop, in the menu bar and under the notch / [apple] / [github](https://github.com/Yudaotor/lyrimuse)
 
 ### Online music players
 

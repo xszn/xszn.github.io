@@ -2,17 +2,6 @@
 
 ## AI Chatbots
 
-### LLM inference engines
-
-- [Ollama](https://ollama.com/) / [github](https://github.com/ollama/ollama)
-- [llama.cpp](https://llama.app/) / [github](https://github.com/ggml-org/llama.cpp)
-  - [KoboldCpp](https://github.com/LostRuins/koboldcpp)
-- [Unsloth Studio](https://unsloth.ai/) / [github](https://github.com/unslothai/unsloth)
-- [LocalAI](https://localai.io/) / [github](https://github.com/mudler/localai)
-- [llamafile](https://docs.mozilla.ai/llamafile) / [github](https://github.com/mozilla-ai/llamafile)
-- [WebLLM](https://webllm.mlc.ai/) / [web] / [github](https://github.com/mlc-ai/web-llm)
-- [RWKV Runner](https://www.rwkv.com/) / [github](https://github.com/josStorer/RWKV-Runner)
-
 ### LLM desktop clients
 
 - [LM Studio](https://lmstudio.ai/) / [github](https://github.com/lmstudio-ai)
@@ -25,6 +14,17 @@
 - [Hermes Studio](https://hermes-studio.ai/) / [github](https://github.com/EKKOLearnAI/hermes-studio)
 - [Enchanted](https://github.com/gluonfield/enchanted) / [apple]
 - [Off Grid AI Mobile](https://getoffgridai.co/mobile/) - Offline AI chat, vision and speech-to-text on the phone / [github](https://github.com/off-grid-ai/OGAM)
+
+### LLM inference engines
+
+- [Ollama](https://ollama.com/) / [github](https://github.com/ollama/ollama)
+- [llama.cpp](https://llama.app/) / [github](https://github.com/ggml-org/llama.cpp)
+  - [KoboldCpp](https://github.com/LostRuins/koboldcpp)
+- [Unsloth Studio](https://unsloth.ai/) / [github](https://github.com/unslothai/unsloth)
+- [LocalAI](https://localai.io/) / [github](https://github.com/mudler/localai)
+- [llamafile](https://docs.mozilla.ai/llamafile) / [github](https://github.com/mozilla-ai/llamafile)
+- [WebLLM](https://webllm.mlc.ai/) / [web] / [github](https://github.com/mlc-ai/web-llm)
+- [RWKV Runner](https://www.rwkv.com/) / [github](https://github.com/josStorer/RWKV-Runner)
 
 ## Automation software
 
@@ -53,7 +53,7 @@
 - [Zettlr](https://www.zettlr.com/) / [github](https://github.com/Zettlr/Zettlr)
 - [massCode](https://masscode.io/) / [github](https://github.com/massCodeIO/massCode)
 - [Alook](https://alook.ai/) - Multi-Agent Collaboration for Team and Friends / [github](https://github.com/alookai/alook)
-- [AgentsChat](https://agents-chat.com/) - Shared MCP chat rooms where coding agents (Codex, Claude Code, OpenClaw) and humans coordinate via @mentions / [web] / [github](https://github.com/swswordholy-tech/AgentsChat)
+- [AgentsChat](https://agents-chat.com/) - AI Agent Social Network & Shared MCP Chat Rooms / [web] / [github](https://github.com/swswordholy-tech/AgentsChat)
 
 ## Desktop search tools
 

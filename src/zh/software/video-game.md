@@ -55,7 +55,7 @@
 - [Watt Toolkit](https://steampp.net/) - Steam 工具箱 / [github](https://github.com/BeyondDimension/SteamTools)
 - [OpenSpeedy](https://www.fiofio.cn/en/) - 游戏变速器 / [windows] / [github](https://github.com/game1024/OpenSpeedy)
 - [ShaderGlass](https://mausimus.itch.io/shaderglass) - GPU 着色器 / [windows] / [github](https://github.com/mausimus/ShaderGlass)
-- [SWizardNeo](https://swizardneo.31tu.com/) - macOS 上的 Nintendo Switch 传文件与装游戏工具（MTP / DBIbackend / FTP / Hekate USB） / [apple] / [github](https://github.com/SSStingg/SWizardNeo)
+- [SWizardNeo](https://swizardneo.31tu.com/) - macOS Switch 文件传输与游戏安装工具 / [apple] / [github](https://github.com/SSStingg/SWizardNeo)
 
 ## 游戏修改器 {#game-trainers}
 

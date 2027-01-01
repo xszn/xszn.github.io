@@ -8,6 +8,10 @@
 - [ocenaudiso](https://www.ocenaudio.com/) - Easy, fast and powerful audio editor <Badge type="info" text="Freeware" />
 - [Mix Doctor](https://haidood.github.io/chroma-release/tools/mix-doctor/) - 免费在线响度、真峰值、波峰因数与超低音相位检测工具 & [Sub Fixer](https://haidood.github.io/chroma-release/tools/sub-fixer/) - 免费在线音频混音大师 <Badge type="info" text="Freeware" /> / [web]
 
+## 音频流媒体软件 {#audio-streaming-software}
+
+- [MicDrop](https://maskarauder.com/micdrop/) - 将 PC、Mac 和 Linux 上的音频流传输到手机和麦克风 / [github](https://github.com/maskarauder/MicDrop)
+
 ### 数字音频工作站 {#digital-audio-workstation-software}
 
 - [VoiceStudio](https://voicestudio.sh/) / [github](https://github.com/debpalash/VoiceStudio)
@@ -43,7 +47,7 @@
 - [Audion](https://www.audionplayer.com/) / [github](https://github.com/dupitydumb/Audion)
 - [Audiofy](https://github.com/iZakirSheikh/Audiofy) / [android]
 - [Needle](https://yorben.me/needle/) - 在 macOS 程序坞旁边的角落显示正在播放的专辑封面 / [apple] / [github](https://github.com/Yvsleyen00941/Needle)
-- [Lyrimuse](https://yudaotor.github.io/lyrimuse/) - 给 Apple Music、Spotify 等 30 款播放器显示逐字歌词，有桌面歌词、菜单栏歌词、灵动岛歌词和触控栏歌词 / [apple] / [github](https://github.com/Yudaotor/lyrimuse)
+- [Lyrimuse](https://yudaotor.github.io/lyrimuse/) - 逐字同步的歌词，挂在桌面、菜单栏和刘海上 / [apple] / [github](https://github.com/Yudaotor/lyrimuse)
 
 ### 在线音乐播放器 {#online-music-players}
 

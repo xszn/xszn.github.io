@@ -1,5 +1,9 @@
 # Graphics software
 
+## 3D graphics software {#three-dimensional-graphics-software}
+
+- [Armory3D](https://armory3d.com/) - Create 3D Animation / [github](https://github.com/armory3d/armory)
+
 ## Image compression
 
 - [ImageOptim](https://imageoptim.com/mac) / [apple] / [github](https://github.com/ImageOptim/ImageOptim)
@@ -15,24 +19,15 @@
   - [Rimage GUI](https://github.com/Mikachu2333/rimage_gui) / [windows]
 - [Curtail](https://github.com/Huluti/Curtail) / [linux]
 
-## Raster graphics editors
+## Image upscaling software
 
-- [GIMP](https://www.gimp.org/) / [github](https://github.com/gnome/gimp)
-- [Graphite](https://graphite.art/) / [web] / [github](https://github.com/GraphiteEditor/Graphite)
-- [JS Paint](https://jspaint.app/about) / [github](https://github.com/1j01/jspaint)
-- [PixiEditor](https://pixieditor.net/) / [github](https://github.com/PixiEditor/PixiEditor)
-- [VTracer](https://www.visioncortex.org/vtracer/) / [github](https://github.com/visioncortex/vtracer)
-- [Pinta](https://www.pinta-project.com/) / [github](https://github.com/PintaProject/Pinta)
-- [PhotoDemon](https://photodemon.org/) / [windows] / [github](https://github.com/tannerhelland/PhotoDemon)
-- [Raster Master](https://github.com/RetroNick2020/raster-master) / [windows]
-- [ItsPaint](https://itspaintmac.com/) - Native Mac paint app for marking up screenshots / [apple] / [github](https://github.com/joshlin2201/itspaint)
-
-## Vector graphics editors
-
-- [Inkscape](https://inkscape.org/) / [gitlab](https://gitlab.com/inkscape/inkscape)
-- [GodSVG](https://www.godsvg.com/) / [github](https://github.com/MewPurPur/GodSVG)
-- [Glaxnimate](https://glaxnimate.org/) / [github](https://github.com/KDE/glaxnimate)
-- [TrueDraft CAD](https://www.truedraftcad.com/) - Open-Source Multi-Story 2D/3D Floor Plan & Blueprint Maker / [web] / [github](https://github.com/truedraftcad/truedraft-cad)
+- [Upscayl](https://upscayl.org/) / [github](https://github.com/upscayl/upscayl)
+- [Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) / [windows]
+- [Final2x](https://github.com/EutropicAI/Final2x)
+- [chaiNNer](https://chainner.app/) / [github](https://github.com/chaiNNer-org/chaiNNer)
+- [RealSR-NCNN-Android](https://github.com/tumuyan/RealSR-NCNN-Android) / [android]
+- [Real-ESRGAN GUI](https://akarin.dev/realesrgan-gui/) / [github](https://github.com/TransparentLC/realesrgan-gui)
+- [AI SuperResolution](https://github.com/X-Lucifer/X.SuperResolution) / [windows]
 
 ## Image viewers
 
@@ -49,6 +44,18 @@
 - [ImageViewer](https://github.com/kopaka1822/ImageViewer) / [windows]
 - [PixelViewer](https://carinastudio.azurewebsites.net/PixelViewer/) / [github](https://github.com/carina-studio/PixelViewer)
 - [Simple Image Viewer](https://torum.github.io/Image-viewer/) / [github](https://github.com/torum/Image-viewer)
+
+## Raster graphics editors
+
+- [GIMP](https://www.gimp.org/) / [github](https://github.com/gnome/gimp)
+- [Graphite](https://graphite.art/) / [web] / [github](https://github.com/GraphiteEditor/Graphite)
+- [JS Paint](https://jspaint.app/about) / [github](https://github.com/1j01/jspaint)
+- [PixiEditor](https://pixieditor.net/) / [github](https://github.com/PixiEditor/PixiEditor)
+- [VTracer](https://www.visioncortex.org/vtracer/) / [github](https://github.com/visioncortex/vtracer)
+- [Pinta](https://www.pinta-project.com/) / [github](https://github.com/PintaProject/Pinta)
+- [PhotoDemon](https://photodemon.org/) / [windows] / [github](https://github.com/tannerhelland/PhotoDemon)
+- [Raster Master](https://github.com/RetroNick2020/raster-master) / [windows]
+- [ItsPaint](https://itspaintmac.com/) - Native Mac paint app for marking up screenshots / [apple] / [github](https://github.com/joshlin2201/itspaint)
 
 ## Screenshot software
 
@@ -67,12 +74,9 @@
 - [ZenShot](https://www.zenshot.cn/) / [github](https://github.com/easysoft/zenshot)
 - [MiniSnip](https://github.com/deminimis/MiniSnip) / [windows]
 
-## Image upscaling software
+## Vector graphics editors
 
-- [Upscayl](https://upscayl.org/) / [github](https://github.com/upscayl/upscayl)
-- [Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) / [windows]
-- [Final2x](https://github.com/EutropicAI/Final2x)
-- [chaiNNer](https://chainner.app/) / [github](https://github.com/chaiNNer-org/chaiNNer)
-- [RealSR-NCNN-Android](https://github.com/tumuyan/RealSR-NCNN-Android) / [android]
-- [Real-ESRGAN GUI](https://akarin.dev/realesrgan-gui/) / [github](https://github.com/TransparentLC/realesrgan-gui)
-- [AI SuperResolution](https://github.com/X-Lucifer/X.SuperResolution) / [windows]
+- [Inkscape](https://inkscape.org/) / [gitlab](https://gitlab.com/inkscape/inkscape)
+- [GodSVG](https://www.godsvg.com/) / [github](https://github.com/MewPurPur/GodSVG)
+- [Glaxnimate](https://glaxnimate.org/) / [github](https://github.com/KDE/glaxnimate)
+- [TrueDraft CAD](https://www.truedraftcad.com/) - Open-Source Multi-Story 2D/3D Floor Plan & Blueprint Maker / [web] / [github](https://github.com/truedraftcad/truedraft-cad)

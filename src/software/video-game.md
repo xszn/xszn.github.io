@@ -55,7 +55,7 @@
 - [Watt Toolkit](https://steampp.net/) - Steam tools / [github](https://github.com/BeyondDimension/SteamTools)
 - [OpenSpeedy](https://www.fiofio.cn/en/) - Game speed controller / [windows] / [github](https://github.com/game1024/OpenSpeedy)
 - [ShaderGlass](https://mausimus.itch.io/shaderglass) - GPU Shader / [windows] / [github](https://github.com/mausimus/ShaderGlass)
-- [SWizardNeo](https://swizardneo.31tu.com/) - macOS Nintendo Switch file transfer & game installer (MTP / DBIbackend / FTP / Hekate USB) / [apple] / [github](https://github.com/SSStingg/SWizardNeo)
+- [SWizardNeo](https://swizardneo.31tu.com/) - macOS Nintendo Switch File Transfer & Game Installer / [apple] / [github](https://github.com/SSStingg/SWizardNeo)
 
 ## Game trainers
 
