@@ -43,6 +43,7 @@
 - [Audion](https://www.audionplayer.com/) / [github](https://github.com/dupitydumb/Audion)
 - [Audiofy](https://github.com/iZakirSheikh/Audiofy) / [android]
 - [Needle](https://yorben.me/needle/) - 在 macOS 程序坞旁边的角落显示正在播放的专辑封面 / [apple] / [github](https://github.com/Yvsleyen00941/Needle)
+- [Lyrimuse](https://yudaotor.github.io/lyrimuse/) - 给 Apple Music、Spotify 等 30 款播放器显示逐字歌词，有桌面歌词、菜单栏歌词、灵动岛歌词和触控栏歌词 / [apple] / [github](https://github.com/Yudaotor/lyrimuse)
 
 ### 在线音乐播放器 {#online-music-players}
 

@@ -43,6 +43,7 @@
 - [Audion](https://www.audionplayer.com/) / [github](https://github.com/dupitydumb/Audion)
 - [Audiofy](https://github.com/iZakirSheikh/Audiofy) / [android]
 - [Needle](https://yorben.me/needle/) - Now Playing album art beside the macOS Dock / [apple] / [github](https://github.com/Yvsleyen00941/Needle)
+- [Lyrimuse](https://yudaotor.github.io/lyrimuse/) - Word-synced lyrics for Apple Music, Spotify and 28 more players, shown on the desktop, in the menu bar, under the notch or on the Touch Bar / [apple] / [github](https://github.com/Yudaotor/lyrimuse)
 
 ### Online music players
 
