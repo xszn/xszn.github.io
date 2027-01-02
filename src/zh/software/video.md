@@ -16,6 +16,7 @@
 - [MPC-HC](https://github.com/clsid2/mpc-hc) / [windows]
   - [MPC-BE](https://github.com/Aleksoid1978/MPC-BE) / [windows]
 - [Next Player](https://github.com/anilbeesetti/nextplayer) / [android]
+- [TappyTV](https://tylerdurden4285.github.io/TappyTV/) - 适用于 Android TV 的 IPTV 播放器，可播放你自己的 M3U 列表 / [android] / [github](https://github.com/tylerdurden4285/TappyTV)
 - [NipaPlay](https://nipaplay.aimes-soft.com/) / [github](https://github.com/AimesSoft/NipaPlay-Reload)
 - [Flyleaf](https://github.com/SuRGeoNix/Flyleaf) / [windows]
 - [Potplayer](https://potplayer.tv/) <Badge type="info" text="Freeware" />
